@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "prompts": [
+    {
+      "promptId": "fey-m1-01",
+      "moduleId": 1,
+      "sectionId": "cap-1-2",
+      "title": "Metacognizione e Studente-Regista",
+      "question": "Spiega con parole tue (come a una matricola al primo giorno) cosa significa essere uno 'Studente-Regista' invece di un 'attore meccanico', indicando cosa cambia prima, durante e dopo lo studio.",
+      "contextHint": "Richiama la definizione di Flavell (1979) e le tre fasi del ciclo metacognitivo (Cap. 1.2).",
+      "checklist": [
+        "Ho spiegato che la metacognizione significa osservare e regolare il proprio pensiero e apprendimento.",
+        "Ho descritto la fase Prima (Pianificazione): obiettivo specifico, conoscenze pregresse, strategia, stima dei tempi.",
+        "Ho descritto la fase Durante (Monitoraggio): verifica a testo coperto, controllo dell'attenzione, aggiustamento della tecnica.",
+        "Ho descritto la fase Dopo (Valutazione): verifica dell'obiettivo, analisi di cosa ha funzionato/ostacolato e piano di miglioramento."
+      ]
+    },
+    {
+      "promptId": "fey-m1-02",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2",
+      "title": "Mindset di Crescita autentico vs Falso Growth Mindset",
+      "question": "Qual è la differenza tra Fixed Mindset, Growth Mindset autentico e 'Falso Growth Mindset'? Fai un esempio concreto di come cambia la reazione davanti a un voto basso.",
+      "contextHint": "Pensa alla neuroplasticità (sinapsi), al ruolo della parola 'ancora' e al confronto Marco vs Giulia (Cap. 1.3).",
+      "checklist": [
+        "Ho distinto la mentalità fissa (tratti immutabili, errore = verdetto) da quella di crescita (neuroplasticità, errore = informazione).",
+        "Ho spiegato la funzione della parola 'ancora' nel dialogo interno.",
+        "Ho chiarito che il 'falso growth mindset' consiste nel lodare lo sforzo sterile senza cambiare strategia né verificare i risultati.",
+        "Ho mostrato un esempio pratico di reazione costruttiva (chiedere feedback, analizzare errori, cambiare metodo)."
+      ]
+    },
+    {
+      "promptId": "fey-m1-03",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-2",
+      "title": "Energia, Matrice di Eisenhower e Pomodoro",
+      "question": "Come lavorano insieme gestione dell'energia, Matrice di Eisenhower e Tecnica del Pomodoro per prevenire il cramming e il burnout?",
+      "contextHint": "Collega ritmi ultradiani (Deep Work vs Low Energy), Quadrante 2 e qualità delle pause (Cap. 1.4).",
+      "checklist": [
+        "Ho spiegato perché contano i picchi di energia (ritmi ultradiani) e non solo la quantità grezza di ore.",
+        "Ho distinto le 4 aree della Matrice di Eisenhower spiegando perché investire nel Quadrante 2 evita le crisi del Quadrante 1.",
+        "Ho descritto l'alternanza sprint/pausa del Pomodoro e l'importanza di pause reali senza smartphone (Defaticamento Naturale).",
+        "Ho collegato questi strumenti al tracciamento oggettivo nel Diario di Studio."
+      ]
+    },
+    {
+      "promptId": "fey-m2-01",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "title": "Illusione della Fluidità e Difficoltà Desiderabile",
+      "question": "Perché rileggere cinque volte un capitolo fa sentire sicuri ma spesso porta a fare scena muta all'esame? Spiega l'illusione della fluidità e il suo antidoto.",
+      "contextHint": "Usa i concetti di familiarità percettiva, Difficoltà Desiderabile (Bjork) e Active Recall / Testing Effect (Cap. 2.1).",
+      "checklist": [
+        "Ho chiarito la differenza tra riconoscere un testo familiare e saperlo recuperare attivamente a libro chiuso.",
+        "Ho spiegato cos'è la 'difficoltà desiderabile' (sforzo costruttivo che rafforza le tracce neurali).",
+        "Ho descritto il meccanismo di Active Recall (lettura → richiamo senza appunti → verifica sulla fonte).",
+        "Ho citato come Feynman o Foglio Bianco smascherino subito le lacune nascoste."
+      ]
+    },
+    {
+      "promptId": "fey-m2-02",
+      "moduleId": 2,
+      "sectionId": "cap-2-3",
+      "title": "La Scrivania Mentale: Carico Cognitivo e SQ3R",
+      "question": "Usando la metafora della scrivania mentale, spiega come il Metodo SQ3R e l'eliminazione delle distrazioni aiutano la memoria di lavoro a trasferire le nozioni nella memoria a lungo termine.",
+      "contextHint": "Distingui i tre tipi di carico cognitivo di Sweller (1988) e i 5 passi di Robinson (Cap. 2.2 e 2.3).",
+      "checklist": [
+        "Ho descritto i tre carichi: Intrinseco (gestibile col chunking), Estraneo (da azzerare) e Pertinente (da massimizzare).",
+        "Ho spiegato le 3 strategie protettive: Frammentazione, Focus Esclusivo e Doppio Canale.",
+        "Ho illustrato i 5 passi dell'SQ3R (Survey, Question, Read, Recite, Review).",
+        "Ho spiegato il senso della Sottolineatura Ritardata a massimo 3 colori."
+      ]
+    },
+    {
+      "promptId": "fey-m2-03",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "title": "Cornell, Doppia Codifica e Mappe (Mentali vs Concettuali)",
+      "question": "Spiega a un compagno come funzionano il Metodo Cornell e le due tipologie di mappe (Mentali e Concettuali), facendo un esempio pratico di trasformazione di un capitolo universitario.",
+      "contextHint": "Collega le 3 zone Cornell, i due canali di Paivio (1990), i 7 passi e le parole-legame delle mappe ed evita gli errori comuni (Cap. 2.4).",
+      "checklist": [
+        "Ho descritto le 3 aree del Metodo Cornell (Note a destra, Indizi/Domande a sinistra, Sintesi in basso) e il test attivo coprendo la destra.",
+        "Ho spiegato la Doppia Codifica (canale verbale + visivo) e le 4 prerogative degli appunti (Chiari, Ordinati, Leggibili, Esaustivi).",
+        "Ho distinto Mappa Mentale (radiale, 1 parola chiave/ramo, colori per iniziare) da Mappa Concettuale (gerarchica, nodi e parole-legame esplicite per argomentare), citando gli errori da evitare.",
+        "Ho mostrato un esempio pratico concreto (es. Il Contratto o le Cause della Prima Guerra Mondiale) spiegando la differenza tra rami associativi e proposizioni logiche."
+      ]
+    },
+    {
+      "promptId": "fey-m3-01",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "title": "Curva dell'Oblio e Spaced Repetition",
+      "question": "Perché dimentichiamo così in fretta ciò che studiamo e come si 'appiattisce' la Curva dell'Oblio di Ebbinghaus senza ridursi al cramming?",
+      "contextHint": "Richiama gli esperimenti di Ebbinghaus (50-80% in 24h), gli intervalli crescenti e il ruolo dei software SRS (Cap. 3.1).",
+      "checklist": [
+        "Ho spiegato la scoperta di Ebbinghaus (oblio rapido nelle prime 24 ore, poi stabilizzazione lenta).",
+        "Ho chiarito perché dimenticare è un filtraggio naturale e cosa accelera l'oblio (interferenza, disinteresse, difficoltà).",
+        "Ho descritto la Spaced Repetition con intervalli crescenti (es. 24h, 3-4 gg, 7-10 gg, 3-4 settimane).",
+        "Ho spiegato come le flashcard SRS automatizzano i ripassi premiando il richiamo attivo prima della verifica."
+      ]
+    },
+    {
+      "promptId": "fey-m3-02",
+      "moduleId": 3,
+      "sectionId": "cap-3-3",
+      "title": "Big Picture, Simulazione (Scritta/Orale) e Analisi dell'Errore",
+      "question": "Come si costruisce la 'Big Picture' di un esame, come si simula concretamente sia una prova scritta sia un colloquio orale, e perché il Diario degli Errori trasforma ogni sbaglio in vantaggio?",
+      "contextHint": "Includi il syllabus ('stele di Rosetta'), la simulazione orale ad alta voce con domanda imprevista e i 4 tipi di errore (Cap. 3.2 e 3.3).",
+      "checklist": [
+        "Ho descritto la Big Picture: syllabus, 3-7 macro-pilastri e connessioni trasversali esplicite.",
+        "Ho spiegato le condizioni realistiche della simulazione sia Scritta (timer, tracce, zero aiuti) sia Orale (risposte ad alta voce a libro chiuso, domande trasversali impreviste, registrazione/pari).",
+        "Ho elencato i 4 tipi di errore (Conoscenza, Richiamo/lapsus, Applicazione, Distrazione o Ascolto) con sintomi scritti e orali.",
+        "Ho associato a ciascun errore l'azione correttiva mirata tramite il Diario degli Errori."
+      ]
+    },
+    {
+      "promptId": "fey-m3-03",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "title": "Gestione Ansia, Strategia d'Aula (Scritto e Orale) e Metodo P-E-C",
+      "question": "Immagina di sostenere domani uno scritto o un esame orale: spiega quali tecniche di regolazione emotiva, strategia iniziale e struttura argomentativa usi dal corridoio o banco fino alla chiusura della risposta.",
+      "contextHint": "Collega Box Breathing, Grounding posturale, Ristrutturazione Cognitiva, Triage (scritto) / Micro-Regia e Priming (orale) e Metodo P-E-C (Cap. 3.4).",
+      "checklist": [
+        "Ho adattato Box Breathing 4-4-4-4, Grounding fisico (scrivania o postura/sguardo orale) e Ristrutturazione Cognitiva a entrambe le prove.",
+        "Ho distinto il Triage Strategico dello scritto dalla Micro-Regia iniziale (3-5s di pausa e gestione di un vuoto tramite Big Picture/Priming) nell'esame orale.",
+        "Ho mostrato la differenza tra risposta nozionistica e risposta efficace sia su carta sia a voce.",
+        "Ho definito con un esempio pratico P (Punto/tesi subito), E (Evidenza mirata) e C (Connessione con la visione d'insieme)."
+      ]
+    },
+    {
+      "promptId": "fey-m4-01",
+      "moduleId": 4,
+      "sectionId": "cap-4-1",
+      "title": "Il Triangolo della Performance Cognitiva",
+      "question": "Perché uno studente 'non è un cervello su un bastone'? Spiega con precisione biologica cosa succede a memoria e attenzione attraverso Sonno, Alimentazione e Movimento.",
+      "contextHint": "Cita ippocampo/neocorteccia e sistema glinfatico (Walker), carico glicemico/idratazione e BDNF (Cap. 4.1).",
+      "checklist": [
+        "Sonno (7-9 ore): consolidamento ippocampo → neocorteccia (riduzione fino al 40% se si salta una notte) + pulizia tossine tramite sistema glinfatico.",
+        "Alimentazione (~20% calorie cerebrali): evitare picchi/crolli glicemici da zuccheri semplici; preferire carboidrati complessi, Omega-3, antiossidanti e acqua.",
+        "Movimento (20-45 min): aumento flusso sanguigno cerebrale e rilascio di BDNF per sopravvivenza neuronale e neurogenesi.",
+        "Ho collegato questi tre pilastri alle pause attive e allo spegnimento digitale serale."
+      ]
+    },
+    {
+      "promptId": "fey-m4-02",
+      "moduleId": 4,
+      "sectionId": "cap-4-2",
+      "title": "Mindfulness, Deep Work e Sistema Integrato",
+      "question": "Spiega come proteggere la propria concentrazione nell'economia dell'attenzione combinando Mindfulness, rituale di Lavoro Profondo e una Dashboard centralizzata.",
+      "contextHint": "Includi il Ciclo della Consapevolezza, le 3 fasi del Deep Work (spazio, barriere digitali, rituale) e il valore di una Dashboard unica (Cap. 4.2 e 4.3).",
+      "checklist": [
+        "Ho spiegato il Ciclo della Consapevolezza (vagare → accorgersi senza giudizio → tornare al respiro) e l'effetto sulla corteccia prefrontale.",
+        "Ho descritto le 3 leve del Deep Work: scrivania essenziale/cono di luce, telefono invisibile + PC blindato, ancora sensoriale + micro-obiettivo + timer.",
+        "Ho chiarito perché una Dashboard centralizzata (analogica o digitale no-brand) riduce il carico cognitivo estraneo.",
+        "Ho menzionato i due blocchi chiave della Dashboard: Pianificazione/Tracciamento e Hub delle Materie."
+      ]
+    },
+    {
+      "promptId": "fey-m4-03",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4",
+      "title": "Saggezza Digitale e Uso Etico dell'IA",
+      "question": "Come si usa l'Intelligenza Artificiale come alleato nello studio senza cadere nel plagio, nelle allucinazioni o nell'atrofia cognitiva? Spiega il Framework responsabile.",
+      "contextHint": "Richiama Grounding documentale, i 3 rischi principali (Plagio, Hallucinations, Over-reliance), Intenzione-Verifica-Originalità e Time Blocking (Cap. 4.4 e 4.5).",
+      "checklist": [
+        "Ho spiegato il principio guida: amplificare il pensiero attivo, non aggirare lo sforzo cognitivo.",
+        "Ho illustrato il vantaggio e il limite dei sistemi ancorati alle fonti (grounding con citazioni dirette, ma verifica sempre dovuta).",
+        "Ho descritto i 3 rischi: Plagio, AI Hallucinations (fonti inventate) e Over-reliance/atrofia cognitiva (prevenibile con sessioni AI-free).",
+        "Ho esposto il Framework delle 3 domande: Intenzione, Verifica (fact-checking/cross-referencing) e Originalità."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "scientificWorks": [
+    {
+      "id": "bib-akgun-2022",
+      "authors": "Akgun, S., & Greenhow, C.",
+      "year": "2022",
+      "title": "Artificial intelligence in education: Addressing ethical challenges in K–12 settings",
+      "publication": "AI and Ethics, 2(3), 431–440",
+      "url": "https://doi.org/10.1007/s43681-021-00096-7",
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-apa-2020",
+      "authors": "American Psychological Association",
+      "year": "2020",
+      "title": "Publication manual of the American Psychological Association (7th ed.)",
+      "publication": "American Psychological Association",
+      "url": null,
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-bjork-1992",
+      "authors": "Bjork, R. A., & Bjork, E. L.",
+      "year": "1992",
+      "title": "A new theory of disuse and an old theory of stimulus fluctuation",
+      "publication": "In A. F. Healy, S. M. Kosslyn, & R. M. Shiffrin (Eds.), From learning processes to cognitive processes: Essays in honor of William K. Estes (Vol. 2, pp. 35–67). Lawrence Erlbaum Associates",
+      "url": null,
+      "relatedModules": [1, 2, 3]
+    },
+    {
+      "id": "bib-brown-2014",
+      "authors": "Brown, P. C., Roediger, H. L., III, & McDaniel, M. A.",
+      "year": "2014",
+      "title": "Make it stick: The science of successful learning",
+      "publication": "Harvard University Press",
+      "url": null,
+      "relatedModules": [1, 2, 3, 4]
+    },
+    {
+      "id": "bib-cepeda-2006",
+      "authors": "Cepeda, N. J., Pashler, H., Vul, E., Wixted, J. T., & Rohrer, D.",
+      "year": "2006",
+      "title": "Distributed practice in verbal recall tasks: A review and quantitative synthesis",
+      "publication": "Psychological Bulletin, 132(3), 354–380",
+      "url": null,
+      "relatedModules": [3]
+    },
+    {
+      "id": "bib-chan-2023",
+      "authors": "Chan, C. K. Y., & Hu, W.",
+      "year": "2023",
+      "title": "Students' voices on generative AI: Perceptions, benefits, and challenges in higher education",
+      "publication": "International Journal of Educational Technology in Higher Education, 20, 43",
+      "url": "https://doi.org/10.1186/s41239-023-00411-8",
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-cirillo-2018",
+      "authors": "Cirillo, F.",
+      "year": "2018",
+      "title": "The Pomodoro Technique",
+      "publication": "Currency",
+      "url": null,
+      "relatedModules": [1]
+    },
+    {
+      "id": "bib-cotton-2024",
+      "authors": "Cotton, D. R. E., Cotton, P. A., & Shipway, J. R.",
+      "year": "2024",
+      "title": "Chatting and cheating: Ensuring academic integrity in the era of generative AI",
+      "publication": "Innovations in Education and Teaching International, 61(2), 228–239",
+      "url": "https://doi.org/10.1080/14703297.2023.2222530",
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-dweck-2016",
+      "authors": "Dweck, C. S.",
+      "year": "2016",
+      "title": "Mindset: The new psychology of success (Updated ed.)",
+      "publication": "Random House",
+      "url": null,
+      "relatedModules": [1, 3]
+    },
+    {
+      "id": "bib-ebbinghaus-1885",
+      "authors": "Ebbinghaus, H.",
+      "year": "1885",
+      "title": "Über das Gedächtnis: Untersuchungen zur experimentellen Psychologie",
+      "publication": "Duncker & Humblot",
+      "url": null,
+      "relatedModules": [3, 4]
+    },
+    {
+      "id": "bib-eisenhower-1954",
+      "authors": "Eisenhower, D. D.",
+      "year": "1954",
+      "title": "Address at the Second Assembly of the World Council of Churches",
+      "publication": "The American Presidency Project",
+      "url": "https://www.presidency.ucsb.edu/documents/address-the-second-assembly-the-world-council-churches-evanston-illinois",
+      "relatedModules": [1]
+    },
+    {
+      "id": "bib-flavell-1979",
+      "authors": "Flavell, J. H.",
+      "year": "1979",
+      "title": "Metacognition and cognitive monitoring: A new area of cognitive-developmental inquiry",
+      "publication": "American Psychologist, 34(10), 906–911",
+      "url": "https://doi.org/10.1037/0003-066X.34.10.906",
+      "relatedModules": [1]
+    },
+    {
+      "id": "bib-holmes-2019",
+      "authors": "Holmes, W., Bialik, M., & Fadel, C.",
+      "year": "2019",
+      "title": "Artificial intelligence in education: Promises and implications for teaching and learning",
+      "publication": "Center for Curriculum Redesign",
+      "url": null,
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-holzel-2011",
+      "authors": "Hölzel, B. K., Carmody, J., Vangel, M., Congleton, C., Yerramsetti, S. M., Gard, T., & Lazar, S. W.",
+      "year": "2011",
+      "title": "Mindfulness practice leads to increases in regional brain gray matter density",
+      "publication": "Psychiatry Research: Neuroimaging, 191(1), 36–43",
+      "url": null,
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-karpicke-2008",
+      "authors": "Karpicke, J. D., & Roediger, H. L.",
+      "year": "2008",
+      "title": "The critical importance of retrieval for learning",
+      "publication": "Science, 319(5865), 966–968",
+      "url": "https://doi.org/10.1126/science.1152408",
+      "relatedModules": [2, 3]
+    },
+    {
+      "id": "bib-karpicke-blunt-2011",
+      "authors": "Karpicke, J. D., & Blunt, J. R.",
+      "year": "2011",
+      "title": "Retrieval practice produces more learning than elaborative studying with concept mapping",
+      "publication": "Science, 331(6018), 772–775",
+      "url": "https://doi.org/10.1126/science.1199327",
+      "relatedModules": [2, 3]
+    },
+    {
+      "id": "bib-knox-2020",
+      "authors": "Knox, J.",
+      "year": "2020",
+      "title": "Artificial intelligence and education in China",
+      "publication": "Learning, Media and Technology, 45(3), 298–311",
+      "url": "https://doi.org/10.1080/17439884.2020.1754236",
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-miller-1956",
+      "authors": "Miller, G. A.",
+      "year": "1956",
+      "title": "The magical number seven, plus or minus two: Some limits on our capacity for processing information",
+      "publication": "Psychological Review, 63(2), 81–97",
+      "url": null,
+      "relatedModules": [2]
+    },
+    {
+      "id": "bib-newport-2016",
+      "authors": "Newport, C.",
+      "year": "2016",
+      "title": "Deep work: Rules for focused success in a distracted world",
+      "publication": "Grand Central Publishing",
+      "url": null,
+      "relatedModules": [1, 4]
+    },
+    {
+      "id": "bib-paivio-1990",
+      "authors": "Paivio, A.",
+      "year": "1990",
+      "title": "Mental representations: A dual coding approach",
+      "publication": "Oxford University Press",
+      "url": null,
+      "relatedModules": [2]
+    },
+    {
+      "id": "bib-pauk-2001",
+      "authors": "Pauk, W.",
+      "year": "2001",
+      "title": "How to study in college (7th ed.)",
+      "publication": "Houghton Mifflin",
+      "url": null,
+      "relatedModules": [2]
+    },
+    {
+      "id": "bib-robinson-1970",
+      "authors": "Robinson, F. P.",
+      "year": "1970",
+      "title": "Effective study (4th ed.)",
+      "publication": "Harper & Row",
+      "url": null,
+      "relatedModules": [2]
+    },
+    {
+      "id": "bib-roediger-2006",
+      "authors": "Roediger, H. L., III, & Karpicke, J. D.",
+      "year": "2006",
+      "title": "Test-enhanced learning: Taking memory tests improves long-term retention",
+      "publication": "Psychological Science, 17(3), 249–255",
+      "url": "https://doi.org/10.1111/j.1467-9280.2006.01693.x",
+      "relatedModules": [2, 3]
+    },
+    {
+      "id": "bib-rosenshine-2012",
+      "authors": "Rosenshine, B.",
+      "year": "2012",
+      "title": "Principles of instruction: Research-based strategies that all teachers should know",
+      "publication": "American Educator, 36(1), 12–19",
+      "url": null,
+      "relatedModules": [2]
+    },
+    {
+      "id": "bib-sokol-2023",
+      "authors": "Sokol, K., & Hyland-Wood, B.",
+      "year": "2023",
+      "title": "The impact of generative artificial intelligence on higher education learning and teaching: A study of educators' perspectives",
+      "publication": "Computers & Education: Artificial Intelligence, 5, 100172",
+      "url": null,
+      "relatedModules": [4]
+    },
+    {
+      "id": "bib-sweller-1988",
+      "authors": "Sweller, J.",
+      "year": "1988",
+      "title": "Cognitive load during problem solving: Effects on learning",
+      "publication": "Cognitive Science, 12(2), 257–285",
+      "url": "https://doi.org/10.1207/s15516709cog1202_4",
+      "relatedModules": [2, 4]
+    },
+    {
+      "id": "bib-sweller-1998",
+      "authors": "Sweller, J., van Merriënboer, J. J., & Paas, F. G.",
+      "year": "1998",
+      "title": "Cognitive architecture and instructional design",
+      "publication": "Educational Psychology Review, 10(3), 251–296",
+      "url": null,
+      "relatedModules": [2]
+    },
+    {
+      "id": "bib-walker-2017",
+      "authors": "Walker, M.",
+      "year": "2017",
+      "title": "Why we sleep: Unlocking the power of sleep and dreams",
+      "publication": "Scribner",
+      "url": null,
+      "relatedModules": [4]
+    }
+  ],
+  "institutionalSitography": [
+    {
+      "id": "sit-apa-2024",
+      "organization": "American Psychological Association",
+      "year": "2024",
+      "title": "APA Style",
+      "url": "https://apastyle.apa.org",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-cdt-2023",
+      "organization": "Center for Digital Thriving",
+      "year": "2023",
+      "title": "Students' use of generative AI: The threat of hallucinations",
+      "url": "https://cdt.org/insights/students-use-of-generative-ai-the-threat-of-hallucinations/",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-cornell-lsc-2020",
+      "organization": "Cornell University Learning Strategies Center",
+      "year": "2020",
+      "title": "The Cornell Note Taking System",
+      "url": "https://lsc.cornell.edu/how-to-study/taking-notes/cornell-note-taking-system/",
+      "relatedModules": [2]
+    },
+    {
+      "id": "sit-cornell-cti-2023",
+      "organization": "Cornell University Center for Teaching Innovation",
+      "year": "2023",
+      "title": "Ethical AI for teaching and learning",
+      "url": "https://teaching.cornell.edu/generative-artificial-intelligence/ethical-ai-teaching-and-learning",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-enrollify-2024",
+      "organization": "Enrollify",
+      "year": "2024",
+      "title": "Ethical considerations for AI use in education",
+      "url": "https://www.enrollify.org/blog/ethical-considerations-for-ai-use-in-education",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-eu-2024",
+      "organization": "European Commission",
+      "year": "2024",
+      "title": "Ethical guidelines for educators on using artificial intelligence and data in teaching and learning",
+      "url": "https://education.ec.europa.eu/focus-topics/digital-education/action-plan/ethical-guidelines-for-educators-on-using-ai",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-buckingham-2021",
+      "organization": "Institute for Ethical AI in Education, University of Buckingham",
+      "year": "2021",
+      "title": "The Institute for Ethical AI in Education",
+      "url": "https://www.buckingham.ac.uk/research/research-in-applied-computing/the-institute-for-ethical-ai-in-education/",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-nature-2024",
+      "organization": "Nature Humanities and Social Sciences Communications",
+      "year": "2024",
+      "title": "AI hallucination: Towards a comprehensive classification of distorted information",
+      "url": "https://www.nature.com/articles/s41599-024-03811-x",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-purdue-2024",
+      "organization": "Purdue University Online Writing Lab",
+      "year": "2024",
+      "title": "APA formatting and style guide",
+      "url": "https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/",
+      "relatedModules": [4]
+    },
+    {
+      "id": "sit-sle-2024",
+      "organization": "Smart Learning Environments",
+      "year": "2024",
+      "title": "The effects of over-reliance on AI dialogue systems on students' cognitive abilities",
+      "url": "https://slejournal.springeropen.com/articles/10.1186/s40561-024-00316-7",
+      "relatedModules": [4]
+    }
+  ]
+}

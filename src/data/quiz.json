@@ -1,0 +1,643 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "questionId": "qz-m1-01",
+      "moduleId": 1,
+      "sectionId": "cap-1-1",
+      "type": "multiple_choice",
+      "prompt": "Quale tra questi 'profili dello studente' cade nella trappola di scambiare la crescente familiarità percettiva con il testo per vera comprensione?",
+      "options": [
+        "Il Maratoneta Notturno",
+        "Il Rilettore Seriale",
+        "Il Copista Instancabile",
+        "Lo Studente-Regista"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il Rilettore Seriale legge e rilegge lo stesso testo finché le parole non gli suonano familiari, ma riconoscere le parole sulla pagina non significa aver compreso il concetto né saperlo recuperare a libro chiuso (Cap. 1.1)."
+    },
+    {
+      "questionId": "qz-m1-02",
+      "moduleId": 1,
+      "sectionId": "cap-1-2",
+      "type": "multiple_choice",
+      "prompt": "Nella metafora dello 'Studente-Regista' (Metacognizione, Flavell 1979), cosa fa lo studente nella fase 'Durante lo studio' (Monitoraggio)?",
+      "options": [
+        "Stima quante ore serviranno prima di aprire il libro",
+        "Verifica se l'obiettivo giornaliero è stato raggiunto a fine serata",
+        "Copre il testo dopo un paragrafo per testare se sa spiegarlo con parole proprie e controlla la propria attenzione",
+        "Riscrive parola per parola gli appunti presi a lezione"
+      ],
+      "correctIndex": 2,
+      "explanation": "Durante lo studio (Monitoraggio, Cap. 1.2.2) lo Studente-Regista controlla in tempo reale comprensione a testo coperto, livello di attenzione ed efficacia della strategia in corso; la stima dei tempi appartiene al 'Prima' e il bilancio finale al 'Dopo'."
+    },
+    {
+      "questionId": "qz-m1-03",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2",
+      "type": "scenario",
+      "prompt": "Dopo aver preso 19 a un esame, uno studente afferma: 'Ok, ho faticato molto ma evidentemente ho studiato con il metodo sbagliato; andrò a ricevimento per capire gli errori e cambiare strategia'. Quale atteggiamento esprime?",
+      "options": [
+        "Fixed Mindset",
+        "Falso Growth Mindset",
+        "Growth Mindset autentico",
+        "Effetto Cramming"
+      ],
+      "correctIndex": 2,
+      "explanation": "Proprio come Giulia nell'esempio del Cap. 1.3.2, lo studente interpreta il voto non come un verdetto personale ma come un dato informativo per analizzare gli errori e modificare strategia, evitando sia la rassegnazione (Fixed) sia la lode sterile dello sforzo (Falso Growth Mindset)."
+    },
+    {
+      "questionId": "qz-m1-04",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2",
+      "type": "true_false",
+      "prompt": "Vero o Falso: Lodare sé stessi o altri semplicemente per 'averci provato e faticato molto', anche quando la strategia non produce miglioramenti, rappresenta un esempio di Growth Mindset autentico.",
+      "options": [
+        "Vero",
+        "Falso"
+      ],
+      "correctIndex": 1,
+      "explanation": "Falso: Carol Dweck definisce questo atteggiamento 'falso growth mindset' (Cap. 1.3.2). Il vero Growth Mindset valorizza lo sforzo come mezzo per apprendere, verificare i risultati e adottare strategie più efficaci."
+    },
+    {
+      "questionId": "qz-m1-05",
+      "moduleId": 1,
+      "sectionId": "cap-1-4",
+      "type": "multiple_choice",
+      "prompt": "Secondo l'approccio della gestione dell'energia (ritmi ultradiani), a cosa conviene dedicare le fasce orarie di calo energetico ('Low Energy')?",
+      "options": [
+        "Allo studio analitico di concetti nuovi e molto complessi",
+        "A compiti operativi a basso carico cognitivo come riordinare appunti o preparare flashcard",
+        "Alla simulazione completa di un esame cronometrato",
+        "Al cramming notturno sostenuto da caffeina"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nel Cap. 1.4 e nelle relative slide si distingue tra Deep Work (riservato ai picchi di lucidità), Compiti Meccanici/Low Energy (riordinare appunti, creare flashcard, pianificare) e Ricarica Strategica."
+    },
+    {
+      "questionId": "qz-m1-06",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-1",
+      "type": "scenario",
+      "prompt": "Quale dei seguenti obiettivi di studio rispetta tutti e cinque i criteri S.M.A.R.T.?",
+      "options": [
+        "'Studiare Diritto Privato molto meglio rispetto al semestre scorso'",
+        "'Imparare a memoria tutto il manuale di 900 pagine entro domani sera'",
+        "'Entro domenica sera leggere e mappare i primi 3 capitoli di Diritto Privato con 4 sessioni da 90 minuti per la prima parte d'esame'",
+        "'Fare del mio meglio ogni giorno per superare l'esame con un buon voto'"
+      ],
+      "correctIndex": 2,
+      "explanation": "Come nell'esempio del Cap. 1.4.1 (Brown et al., 2014), questo traguardo è Specifico (primi 3 capitoli), Misurabile (mappa completata), Raggiungibile (4 sessioni da 90 min), Rilevante (prima parte d'esame) e Definito nel Tempo (entro domenica sera)."
+    },
+    {
+      "questionId": "qz-m1-07",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-2",
+      "type": "multiple_choice",
+      "prompt": "Nella Matrice di Eisenhower, in quale quadrante rientra 'pianificare lo studio con settimane di anticipo, costruire la Big Picture e proteggere sonno e attività fisica'?",
+      "options": [
+        "Quadrante 1 – Importante e Urgente (Crisi)",
+        "Quadrante 2 – Importante ma Non Urgente (Pianificazione e Crescita)",
+        "Quadrante 3 – Non Importante ma Urgente (Interruzioni)",
+        "Quadrante 4 – Non Importante e Non Urgente (Distrazioni)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il Quadrante 2 (Cap. 1.4.2) è lo spazio strategico in cui si costruisce il successo a lungo termine e si prevengono le emergenze del Quadrante 1, sconfiggendo la tirannia dell'urgenza."
+    },
+    {
+      "questionId": "qz-m1-08",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-3",
+      "type": "multiple_choice",
+      "prompt": "Durante i 5 minuti di pausa breve nella Tecnica del Pomodoro (Cirillo, 2018), qual è il comportamento più efficace per il recupero cognitivo?",
+      "options": [
+        "Controllare rapidamente le notifiche sui social media o rispondere alle email",
+        "Continuare a rileggere le ultime righe del paragrafo appena concluso",
+        "Alzarsi, bere acqua, fare stretching e guardare lontano evitando gli schermi",
+        "Saltare la pausa breve per accumulare 20 minuti tutti alla fine"
+      ],
+      "correctIndex": 2,
+      "explanation": "Come spiega il Cap. 1.4.3 (e il principio di Defaticamento Naturale), passare dal libro allo smartphone sottopone il cervello a nuovi stimoli intensi impedendo il recupero neurale; occorre staccare fisicamente e stare lontani dagli schermi."
+    },
+    {
+      "questionId": "qz-m1-09",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-3",
+      "type": "true_false",
+      "prompt": "Vero o Falso: Nella Tecnica del Pomodoro il formato 25/5 minuti è obbligatorio e non può mai essere adattato in 40/10 o 50/15.",
+      "options": [
+        "Vero",
+        "Falso"
+      ],
+      "correctIndex": 1,
+      "explanation": "Falso: il formato 25/5 rappresenta un punto di partenza standard, ma può essere modulato (ad es. 40/10 o 50/15) in base alla reale capacità di concentrazione e alla difficoltà della materia (Cap. 1.4.3)."
+    },
+    {
+      "questionId": "qz-m1-10",
+      "moduleId": 1,
+      "sectionId": "cap-1-5",
+      "type": "multiple_choice",
+      "prompt": "Qual è la funzione principale del Diario di Studio settimanale?",
+      "options": [
+        "Sostituire gli appunti delle lezioni universitarie",
+        "Raccogliere dati oggettivi su tempo reale, pause, energie, distrazioni e pensieri Fixed su cui intervenire",
+        "Calcolare automaticamente il voto finale dell'esame",
+        "Servire esclusivamente a chi studia con strumenti cartacei"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il Diario di Studio funziona come il quaderno di laboratorio dello studente-scienziato (Cap. 1.5): serve a misurare in modo oggettivo ore effettive, ritmi di energia, distrazioni e riformulazioni mindset, su carta o app digitale."
+    },
+
+    {
+      "questionId": "qz-m2-01",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "type": "multiple_choice",
+      "prompt": "Perché Robert Bjork definisce 'desiderabile' la difficoltà introdotta da tecniche attive come spiegare a libro chiuso?",
+      "options": [
+        "Perché rende lo studio più lento e punitivo",
+        "Perché costringe il cervello a uno sforzo di elaborazione e recupero che crea connessioni neurali più forti e durature",
+        "Perché consente di leggere più pagine al minuto",
+        "Perché elimina il bisogno di ripassare prima dell'esame"
+      ],
+      "correctIndex": 1,
+      "explanation": "La difficoltà desiderabile (Bjork & Bjork, 1992, Cap. 2.1) contrasta l'illusione della fluidità: la fatica percepita nello sforzo attivo è il segnale che il cervello sta costruendo una traccia mnemonica solida."
+    },
+    {
+      "questionId": "qz-m2-02",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "type": "multiple_choice",
+      "prompt": "Secondo i dati riportati sul Testing Effect (Cap. 2.1), che percentuale di ritenzione permette il richiamo attivo rispetto ai metodi passivi?",
+      "options": [
+        "Circa 34% contro 80%",
+        "Fino all'80% contro il 34% dei metodi passivi",
+        "Esattamente il 50% in entrambi i casi",
+        "Circa il 15% dopo 30 minuti"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il richiamo attivo (Testing Effect) porta la ritenzione fino all'80%, rispetto a circa il 34% ottenibile con strategie passive come la sola rilettura."
+    },
+    {
+      "questionId": "qz-m2-03",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "type": "scenario",
+      "prompt": "Dopo aver letto un paragrafo di Biologia, chiudi il manuale e provi a spiegarlo a voce alta come a un amico digiuno della materia, accorgendoti che ti blocchi esattamente su un passaggio meccanico. Cosa hai appena applicato?",
+      "options": [
+        "Il Metodo SQ3R completo senza fase Survey",
+        "La Tecnica di Feynman come test anti-illusione della fluidità",
+        "La Sottolineatura Ritardata a 3 colori",
+        "Il sistema glinfatico diurno"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Tecnica di Feynman (Cap. 2.1) consiste nello spiegare un concetto a libro chiuso con parole proprie e semplici: il punto esatto in cui ci si blocca o si ricorre al gergo del libro rivela la lacuna da ristudiare."
+    },
+    {
+      "questionId": "qz-m2-04",
+      "moduleId": 2,
+      "sectionId": "cap-2-2",
+      "type": "multiple_choice",
+      "prompt": "Nel metodo SQ3R di Francis P. Robinson (1970), qual è il passaggio che trasforma la lettura in una 'caccia al tesoro attiva' creando un vuoto informativo?",
+      "options": [
+        "S – Survey (Ispeziona)",
+        "Q – Question (Domanda)",
+        "R – Read (Leggi)",
+        "R – Review (Rivedi)"
+      ],
+      "correctIndex": 1,
+      "explanation": "Nella fase Q – Question (Cap. 2.2) si trasformano i titoli dei paragrafi in domande scritte: il vuoto informativo rende il cervello molto più ricettivo durante la lettura mirata successiva."
+    },
+    {
+      "questionId": "qz-m2-05",
+      "moduleId": 2,
+      "sectionId": "cap-2-2",
+      "type": "true_false",
+      "prompt": "Vero o Falso: La lettura attiva suggerisce di sottolineare immediatamente riga per riga mentre si legge per la prima volta, utilizzando più colori possibili senza limiti.",
+      "options": [
+        "Vero",
+        "Falso"
+      ],
+      "correctIndex": 1,
+      "explanation": "Falso: per evitare l'evidenziazione compulsiva si adotta la Sottolineatura Ritardata (solo alla fine del paragrafo dopo aver compreso il concetto) e una Codifica a Colori con massimo 3 colori dal significato definito (Cap. 2.2)."
+    },
+    {
+      "questionId": "qz-m2-06",
+      "moduleId": 2,
+      "sectionId": "cap-2-3",
+      "type": "multiple_choice",
+      "prompt": "Nella Teoria del Carico Cognitivo di John Sweller (1988), quale carico va ridotto a zero per proteggere lo spazio limitato della memoria di lavoro?",
+      "options": [
+        "Il Carico Pertinente",
+        "Il Carico Intrinseco",
+        "Il Carico Estraneo",
+        "Il Carico Visivo-Spaziale"
+      ],
+      "correctIndex": 2,
+      "explanation": "Il Carico Intrinseco è legato alla complessità della materia (si gestisce con il chunking), il Carico Pertinente è lo sforzo costruttivo da massimizzare, mentre il Carico Estraneo (notifiche, disordine, rumore) ruba spazio alla scrivania mentale e va azzerato (Cap. 2.3)."
+    },
+    {
+      "questionId": "qz-m2-07",
+      "moduleId": 2,
+      "sectionId": "cap-2-3",
+      "type": "multiple_choice",
+      "prompt": "Secondo la Tabella 2.1 (Valutazione del carico cognitivo), quale attività produce Carico Estraneo 'Basso', Carico Pertinente 'Altissimo' ed Efficacia 'Molto Alta'?",
+      "options": [
+        "Leggere passivamente con il telefono acceso",
+        "Evidenziare senza un criterio preciso",
+        "Spiegare un concetto con parole proprie o risolvere un problema a libro chiuso",
+        "Copiare parola per parola le slide del docente"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Tab. 2.1 (p. 34 della guida, Cap. 2.3) mostra che spiegare un concetto con parole proprie e risolvere un problema a libro chiuso generano carico pertinente altissimo ed efficacia molto alta."
+    },
+    {
+      "questionId": "qz-m2-08",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-1",
+      "type": "multiple_choice",
+      "prompt": "Nel Metodo Cornell ideato da Walter Pauk, a cosa serve la Colonna Sinistra (Area di Richiamo / Indizi)?",
+      "options": [
+        "A scrivere un riassunto lungo di tutta la lezione",
+        "A trascrivere parola per parola le frasi del docente durante la spiegazione",
+        "A inserire parole chiave e domande per potersi interrogare coprendo la colonna di destra durante il ripasso",
+        "A disegnare esclusivamente decorazioni grafiche"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Colonna Sinistra del foglio Cornell (Cap. 2.4.1) ospita parole chiave e domande-guida estratte in fase di revisione: coprendo la Colonna Destra degli appunti diventa uno strumento immediato di ripasso attivo."
+    },
+    {
+      "questionId": "qz-m2-09",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "type": "multiple_choice",
+      "prompt": "Qual è il principio alla base della Teoria della Doppia Codifica di Allan Paivio (1990)?",
+      "options": [
+        "Leggere due volte lo stesso paragrafo nello stesso giorno",
+        "Elaborare le informazioni sia tramite il canale verbale sia tramite quello visivo per creare due tracce di recupero in memoria",
+        "Usare contemporaneamente due libri di testo diversi",
+        "Ascoltare musica con testi cantati mentre si ripete ad alta voce"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Teoria della Doppia Codifica (Cap. 2.4.2) dimostra che integrare parole/definizioni (canale verbale) e schemi/immagini/simboli (canale visivo) crea due percorsi mentali indipendenti per recuperare il ricordo all'esame."
+    },
+    {
+      "questionId": "qz-m2-10",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "type": "scenario",
+      "prompt": "Devi organizzare logicamente una teoria complessa esplicitando le relazioni gerarchiche ('determina', 'dipende da', 'si distingue da') per preparare un esame orale. Quale mappa è più indicata?",
+      "options": [
+        "La Mappa Concettuale",
+        "La Mappa Mentale puramente associativa con una sola parola per ramo",
+        "Un elenco puntato di sole date",
+        "Una rilettura passiva di tutto il manuale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Come illustrato nei 7 passi e negli esempi del Cap. 2.4.2, la Mappa Mentale è ideale per generare idee radiali all'inizio dello studio, mentre la Mappa Concettuale organizza gerarchicamente nodi e parole-legame logiche per preparare l'argomentazione scritta o orale."
+    },
+    {
+      "questionId": "qz-m2-11",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "type": "scenario",
+      "prompt": "Per preparare Diritto Privato disegni dei riquadri con interi paragrafi copiati dal libro ('Quando manca uno dei requisiti essenziali del contratto si verifica...') collegati solo da frecce vuote senza etichette. Perché questo schema è poco efficace e come va corretto?",
+      "options": [
+        "Perché non usa almeno sei colori diversi sui riquadri",
+        "Perché contiene frasi lunghe anziché brevi nodi concettuali ed è privo di parole-legame sulle frecce (proposizioni verificabili)",
+        "Perché le mappe concettuali non si possono usare per materie giuridiche",
+        "Perché andrebbe sostituito con la riscrittura integrale del capitolo"
+      ],
+      "correctIndex": 1,
+      "explanation": "Due errori comuni indicati al Cap. 2.4.2 sono inserire paragrafi estesi invece di nodi sintetici (1-3 parole) e lasciare frecce mute: una buona Mappa Concettuale esplicita la relazione con parole-legame (es. '[Assenza di requisito] —(determina)→ [Nullità]')."
+    },
+
+    {
+      "questionId": "qz-m3-01",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "type": "multiple_choice",
+      "prompt": "Che cosa osservò Hermann Ebbinghaus (1885) nei suoi esperimenti sulla Curva dell'Oblio?",
+      "options": [
+        "Che dimentichiamo in modo lineare e lentissimo nell'arco di sei mesi",
+        "Che senza ripassi si può perdere fino al 50-80% delle nuove informazioni entro appena 24 ore, poi il calo rallenta",
+        "Che il cervello non dimentica mai ciò che ha sottolineato con tre colori",
+        "Che il ripasso massiccio la notte prima azzera la curva dell'oblio"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ebbinghaus dimostrò che il crollo mnestico è vertiginoso nelle prime ore/minuti (fino al 50-80% in 24 ore) per poi rallentare; la soluzione per segnalare al cervello cosa conservare è la ripetizione distribuita nel tempo (Cap. 3.1)."
+    },
+    {
+      "questionId": "qz-m3-02",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "type": "multiple_choice",
+      "prompt": "Quale progressione temporale di ripassi esemplifica correttamente la Spaced Repetition nel Capitolo 3.1?",
+      "options": [
+        "10 riletture nella sola serata precedente l'esame",
+        "Entro 24 ore → 3-4 giorni → 7-10 giorni → 3-4 settimane",
+        "Un solo ripasso esattamente dopo 60 giorni",
+        "Ogni 10 minuti per 3 ore consecutive sullo stesso foglio"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Ripetizione Dilazionata (Cap. 3.1) programma i richiami attivi a intervalli crescenti proprio quando l'informazione sta iniziando a svanire (es. 24h, 3-4 gg, 7-10 gg, 3-4 settimane), appiattendo progressivamente la curva dell'oblio."
+    },
+    {
+      "questionId": "qz-m3-03",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "type": "true_false",
+      "prompt": "Vero o Falso: Per sfruttare al meglio un software SRS di flashcard conviene scrivere interi paragrafi lunghi sul fronte della carta e guardare subito la risposta sul retro prima di provare a ricordare.",
+      "options": [
+        "Vero",
+        "Falso"
+      ],
+      "correctIndex": 1,
+      "explanation": "Falso: le flashcard efficaci contengono domande/risposte chiare e concise, ed è essenziale sforzarsi di richiamare la risposta dalla memoria prima di girare la carta (Cap. 3.1)."
+    },
+    {
+      "questionId": "qz-m3-04",
+      "moduleId": 3,
+      "sectionId": "cap-3-2",
+      "type": "multiple_choice",
+      "prompt": "Nella costruzione della 'Big Picture' di un esame, quale documento è definito 'la tua stele di Rosetta' al Passo 1?",
+      "options": [
+        "Il calendario delle festività accademiche",
+        "Il syllabus del corso (insieme all'indice del testo, alle slide e agli appunti)",
+        "La sola copertina del manuale",
+        "Le note personali delle pause Pomodoro"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il syllabus del corso (Cap. 3.2) guida l'individuazione dei 3-7 macro-argomenti portanti su cui costruire la mappa globale della materia dal generale al particolare."
+    },
+    {
+      "questionId": "qz-m3-05",
+      "moduleId": 3,
+      "sectionId": "cap-3-2",
+      "type": "multiple_choice",
+      "prompt": "Secondo il Passo 5 della Big Picture, qual è 'il cuore del metodo' che fa davvero la differenza rispetto a un semplice elenco?",
+      "options": [
+        "Ricopiare tutte le definizioni con un solo colore",
+        "Tracciare connessioni logiche trasversali tra concetti di rami diversi esplicitando il perché del legame",
+        "Memorizzare l'ordine alfabetico dei capitoli",
+        "Limitarsi ai titoli senza inserire dettagli"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il cuore della Big Picture (Cap. 3.2) consiste nel collegare trasversalmente concetti di rami differenti scrivendo sulla linea il tipo di legame ('è la causa di', 'è un'eccezione a'), trasformando lo studio in una rete coerente."
+    },
+    {
+      "questionId": "qz-m3-06",
+      "moduleId": 3,
+      "sectionId": "cap-3-3",
+      "type": "scenario",
+      "prompt": "Dopo una simulazione d'esame ti accorgi di questo sbaglio: 'Conoscevo bene la formula teorica, ma l'ho applicata male nello svolgimento numerico dell'esercizio'. Di che tipo di errore si tratta e cosa devi fare?",
+      "options": [
+        "Errore di Conoscenza → Ristudiare tutto il capitolo con lettura passiva",
+        "Errore di Richiamo → Dormire di più la notte prima",
+        "Errore di Applicazione → Svolgere più esercizi pratici su quella tipologia di problema",
+        "Errore di Distrazione → Non fare più simulazioni"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nella tassonomia dell'Analisi dell'Errore (Cap. 3.3), conoscere la regola teorica ma sbagliarne l'uso pratico è un Errore di Applicazione, la cui azione correttiva mirata è intensificare la pratica guidata su quel tipo di problema."
+    },
+    {
+      "questionId": "qz-m3-07",
+      "moduleId": 3,
+      "sectionId": "cap-3-3",
+      "type": "multiple_choice",
+      "prompt": "Se durante una simulazione scritta o orale sapevi una risposta ma sotto pressione ti è sfuggita ('sulla punta della lingua'), qual è l'azione correttiva indicata dal Cap. 3.3?",
+      "options": [
+        "Intensificare il richiamo attivo con flashcard SRS e simulazioni cronometrate",
+        "Sottolineare di nuovo la pagina con un pennarello diverso",
+        "Ignorare l'errore perché il concetto era già noto",
+        "Riscrivere l'intero manuale"
+      ],
+      "correctIndex": 0,
+      "explanation": "Si tratta di un Errore di Richiamo (lapsus): l'informazione era stata studiata ma il recupero sotto pressione non è ancora abbastanza fluido, quindi va allenato con Active Recall, Spaced Repetition e simulazioni realistiche."
+    },
+    {
+      "questionId": "qz-m3-08",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "type": "multiple_choice",
+      "prompt": "Come si esegue correttamente la tecnica fisiologica del Box Breathing prima di una prova scritta o mentre aspetti in corridoio il tuo turno all'esame orale?",
+      "options": [
+        "Respirare molto velocemente per 30 secondi",
+        "Inspirare 4 secondi, trattenere 4 secondi, espirare 4 secondi, trattenere a vuoto 4 secondi per 1-2 minuti",
+        "Trattenere il respiro il più a lungo possibile una sola volta",
+        "Ripassare mentalmente tutto l'indice in ordine alfabetico fino all'ultimo istante"
+      ],
+      "correctIndex": 1,
+      "explanation": "La Respirazione a Scatola (Box Breathing 4-4-4-4, Cap. 3.4) riduce la risposta 'combatti o fuggi' del sistema nervoso simpatico prima dello scritto o dell'ingresso al colloquio orale, riportando lucidità."
+    },
+    {
+      "questionId": "qz-m3-09",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "type": "scenario",
+      "prompt": "Durante uno scritto universitario leggi tutte le domande all'inizio, scegli di partire da quella in cui ti senti più sicuro e, quando incontri difficoltà su un quesito, passi temporaneamente al successivo. Che principi stai applicando?",
+      "options": [
+        "Triage Strategico ed effetto di innesco (Priming)",
+        "Cramming e Over-reliance",
+        "Illusione della fluidità e Grounding alimentare",
+        "Sistema Glinfatico e Chunking inverso"
+      ],
+      "correctIndex": 0,
+      "explanation": "La Strategia in Aula per lo scritto (Cap. 3.4) prevede un Triage Strategico iniziale (classificare le domande e partire da una sicura) e l'avanzamento in caso di arresto per attivare il recupero associativo (effetto Priming)."
+    },
+    {
+      "questionId": "qz-m3-10",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "type": "multiple_choice",
+      "prompt": "In una risposta scritta oppure orale strutturata con il Metodo P-E-C, cosa deve comparire subito nella prima frase?",
+      "options": [
+        "Un collegamento distante con un altro esame",
+        "Il Punto (P): la risposta diretta e centrale che dichiara subito la tua tesi ('titolo parlato' all'orale)",
+        "Una lunga premessa storica prima di rispondere alla domanda",
+        "Solo una bibliografia in ordine alfabetico"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il Metodo P-E-C (Cap. 3.4) apre sia su carta sia a voce con P – Punto (tesi diretta immediata), prosegue con E – Evidenza (dati, norme, date, esempi) e culmina in C – Connessione (visione d'insieme critica e collegamenti col programma)."
+    },
+    {
+      "questionId": "qz-m3-11",
+      "moduleId": 3,
+      "sectionId": "cap-3-3",
+      "type": "scenario",
+      "prompt": "Devi preparare un importante esame orale. Quale modalità di simulazione elimina davvero l'illusione della fluidità?",
+      "options": [
+        "Ripetere mentalmente i capitoli scorrendo le pagine sottolineate sul letto",
+        "Pescare 2-3 domande casuali più un collegamento imprevisto dal syllabus e rispondere ad alta voce a libro chiuso in 3-5 minuti, registrandosi o confrontandosi con un pari",
+        "Rileggere ad alta voce il proprio riassunto cinque volte di seguito",
+        "Studiare solo le prime due domande più probabili la sera prima"
+      ],
+      "correctIndex": 1,
+      "explanation": "Come indicato al Cap. 3.3, la simulazione orale richiede condizioni realistiche: esposizione rigorosamente ad alta voce a libro chiuso, timer, domanda trasversale imprevista e registrazione/feedback per individuare vaghezze ed errori nel Diario degli Errori."
+    },
+    {
+      "questionId": "qz-m3-12",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "type": "scenario",
+      "prompt": "Durante un esame orale il docente ti pone una domanda specifica ma, per l'emozione, hai un vuoto improvviso su una parola tecnica. Qual è la reazione strategica più efficace?",
+      "options": [
+        "Inventare rapidamente una definizione plausibile sperando che il docente non se ne accorga",
+        "Restare in silenzio rigido fissando il vuoto finché la pressione sale",
+        "Attivare il Grounding (piedi a terra, espiro lento), prendersi 3-5s e dichiarare la cornice della Big Picture (o chiedere una breve precisazione) per innescare l'effetto Priming e impostare P-E-C",
+        "Chiedere subito di ritirarsi dall'appello al primo lapsus"
+      ],
+      "correctIndex": 2,
+      "explanation": "La Micro-Regia orale (Cap. 3.4) combina regolazione fisica (Grounding + espiro lento) e mappatura sulla Big Picture: verbalizzare con calma la cornice generale del tema attiva spesso il ricordo per Priming e mantiene credibilità metodologica."
+    },
+
+    {
+      "questionId": "qz-m4-01",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-1",
+      "type": "multiple_choice",
+      "prompt": "Secondo le ricerche neuroscientifiche citate da Matthew Walker (2017) nel Cap. 4.1.1, cosa accade se si salta una notte di sonno dopo aver studiato?",
+      "options": [
+        "La memoria si consolida comunque in modo identico il pomeriggio seguente",
+        "La capacità di consolidare i ricordi dall'ippocampo alla neocorteccia può ridursi fino al 40% e manca la pulizia glinfatica",
+        "Il sistema glinfatico raddoppia l'efficienza durante la veglia",
+        "Aumenta il rilascio di BDNF compensando la stanchezza"
+      ],
+      "correctIndex": 1,
+      "explanation": "Durante il sonno profondo avvengono sia il trasferimento e riorganizzazione dei ricordi (ippocampo → neocorteccia, ridotto fino al 40% senza sonno) sia la pulizia delle tossine metaboliche tramite il sistema glinfatico (Cap. 4.1.1)."
+    },
+    {
+      "questionId": "qz-m4-02",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-2",
+      "type": "multiple_choice",
+      "prompt": "Quale combinazione alimentare protegge la lucidità mentale evitando picchi e crolli glicemici durante le ore di studio?",
+      "options": [
+        "Zuccheri semplici e bevande molto zuccherate ogni ora",
+        "Carboidrati complessi, grassi sani Omega-3, antiossidanti e idratazione costante con acqua",
+        "Saltare i pasti per non appesantire la digestione",
+        "Affidarsi esclusivamente a caffeina a stomaco vuoto"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il cervello consuma ~20% delle calorie totali: carboidrati complessi (rilascio lento), Omega-3, antiossidanti e acqua prevengono 'nebbia mentale', cali glicemici e disidratazione (Cap. 4.1.2)."
+    },
+    {
+      "questionId": "qz-m4-03",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-3",
+      "type": "multiple_choice",
+      "prompt": "Quale proteina neurotrofica stimolata dall'esercizio aerobico favorisce la sopravvivenza dei neuroni e la neurogenesi nell'ippocampo?",
+      "options": [
+        "SQ3R",
+        "BDNF (Brain-Derived Neurotrophic Factor)",
+        "SRS SM-2",
+        "Insulina glinfatica"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'attività fisica regolare stimola il rilascio di BDNF ('fertilizzante per i neuroni'), oltre ad aumentare subito il flusso ematico cerebrale con una camminata di 20 minuti (Cap. 4.1.3)."
+    },
+    {
+      "questionId": "qz-m4-04",
+      "moduleId": 4,
+      "sectionId": "cap-4-2",
+      "type": "true_false",
+      "prompt": "Vero o Falso: Praticare mindfulness prima dello studio significa riuscire a 'svuotare completamente la mente' senza avere mai alcun pensiero.",
+      "options": [
+        "Vero",
+        "Falso"
+      ],
+      "correctIndex": 1,
+      "explanation": "Falso: come chiarisce il Cap. 4.2, è inevitabile che la mente vaghi; il vero atto di mindfulness (e allenamento della corteccia prefrontale) consiste nell'accorgersene senza giudizio e riportare gentilmente l'attenzione al respiro."
+    },
+    {
+      "questionId": "qz-m4-05",
+      "moduleId": 4,
+      "sectionId": "cap-4-2",
+      "type": "multiple_choice",
+      "prompt": "Nel rituale pratico di 'Deep Work' (Lavoro Profondo, Cap. 4.2), quale misura riguarda le Barriere Digitali?",
+      "options": [
+        "Tenere il telefono capovolto accanto al libro per controllarlo in pausa",
+        "Impostare la modalità aereo sul telefono lasciandolo in un'altra stanza e attivare 'Non disturbare' sul PC chiudendo le schede superflue",
+        "Lavorare con la TV accesa in sottofondo per ridurre il silenzio",
+        "Aprire una finestra social accanto agli appunti"
+      ],
+      "correctIndex": 1,
+      "explanation": "L'assenza visiva elimina la tentazione: telefono invisibile in un'altra stanza e PC blindato senza schede né notifiche proteggono la memoria di lavoro dal carico estraneo (Cap. 4.2)."
+    },
+    {
+      "questionId": "qz-m4-06",
+      "moduleId": 4,
+      "sectionId": "cap-4-3",
+      "type": "multiple_choice",
+      "prompt": "Qual è l'obiettivo primario di costruire una Dashboard integrata (analogica o digitale) per tutti i corsi?",
+      "options": [
+        "Aumentare il numero di app diverse su cui salvare file sparsi",
+        "Centralizzare pianificazione, syllabus, appunti e mappe in un unico hub riducendo il carico cognitivo estraneo",
+        "Evitare di scrivere qualsiasi appunto durante le lezioni",
+        "Sostituire lo studio personale con bacheche decorative"
+      ],
+      "correctIndex": 1,
+      "explanation": "Avere materiali sparsi spreca energie mentali nel cercare e organizzare; una Dashboard unica (raccoglitore ad anelli, database digitale o quaderno digitale a pagina libera) azzera l'attrito iniziale (Cap. 4.3)."
+    },
+    {
+      "questionId": "qz-m4-07",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-3",
+      "type": "multiple_choice",
+      "prompt": "Cosa significa che un sistema di chat documentale usa il 'grounding' sui materiali caricati dallo studente?",
+      "options": [
+        "Che ricerca automaticamente risposte casuali sui social media",
+        "Che ancora le risposte esclusivamente ai documenti forniti (PDF, dispense, appunti) citando i passaggi esatti di provenienza",
+        "Che cancella i documenti originali dopo averli letti",
+        "Che sostituisce l'obbligo di studiare i testi d'esame"
+      ],
+      "correctIndex": 1,
+      "explanation": "Come illustrato nel Cap. 4.4.3, l'ancoraggio alle fonti (grounding) vincola l'IA a rispondere solo in base ai testi caricati dallo studente con citazioni verificabili, riducendo drasticamente le allucinazioni."
+    },
+    {
+      "questionId": "qz-m4-08",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4",
+      "type": "multiple_choice",
+      "prompt": "Quale fenomeno descrivono i dati citati nel Cap. 4.4.4 secondo cui fino al 69% delle fonti bibliografiche generate liberamente da un'IA può risultare privo di DOI verificabile?",
+      "options": [
+        "Testing Effect",
+        "AI Hallucinations (Disinformazione)",
+        "Effetto Priming",
+        "Difficoltà Desiderabile"
+      ],
+      "correctIndex": 1,
+      "explanation": "Le AI Hallucinations consistono nella generazione di dati, citazioni o riferimenti inventati ma espressi con tono sicuro: per questo è indispensabile il fact-checking sistematico su fonti accademiche attendibili (Cap. 4.4.4)."
+    },
+    {
+      "questionId": "qz-m4-09",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4",
+      "type": "scenario",
+      "prompt": "Ti accorgi di provare ansia se devi spiegare un argomento senza poter consultare un'IA conversazionale e deleghi sempre a essa la prima bozza di ogni risposta. A quale rischio sei esposto e qual è l'antidoto?",
+      "options": [
+        "Over-reliance e atrofia cognitiva → Inserire sessioni regolari 'AI-free', fare sforzo autonomo prima di consultare l'IA e usare il framework Intenzione-Verifica-Originalità",
+        "Carico Intrinseco positivo → Aumentare le ore davanti allo schermo di notte",
+        "Falso Growth Mindset → Evitare del tutto le simulazioni d'esame",
+        "Effetto Cornell → Eliminare la colonna delle domande"
+      ],
+      "correctIndex": 0,
+      "explanation": "L'incapacità di spiegare autonomamente e l'ansia senza IA sono indicatori tipici di Over-reliance (Cap. 4.4.4). Mantenere sessioni AI-free, sforzarsi prima da soli e confrontarsi con pari e docenti preserva il pensiero critico."
+    },
+    {
+      "questionId": "qz-m4-10",
+      "moduleId": 4,
+      "sectionId": "cap-4-5",
+      "type": "multiple_choice",
+      "prompt": "Nel progettare una settimana sostenibile (Cap. 4.5), cosa distingue il Time Blocking da una semplice lista di cose da fare (to-do list)?",
+      "options": [
+        "Il Time Blocking elimina qualsiasi pausa o tempo libero nel fine settimana",
+        "Il Time Blocking assegna compiti concreti a blocchi orari specifici sul calendario in armonia con energie, lezioni, movimento e recupero",
+        "La to-do list è più efficace per evitare il cramming",
+        "Il Time Blocking richiede di studiare la stessa materia per 12 ore di fila"
+      ],
+      "correctIndex": 1,
+      "explanation": "Il Time Blocking colloca sullo spazio reale del calendario studio focalizzato, lezioni, elaborazione attiva per modulo, pause di movimento, relazioni sociali e spegnimento serale, rendendo la pianificazione realistica e sostenibile (Cap. 4.5)."
+    }
+  ]
+}

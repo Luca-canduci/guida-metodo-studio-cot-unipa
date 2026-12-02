@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="it" data-font-size="normal" data-theme="light" data-dsa="false">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guida al Metodo di Studio – COT Università degli Studi di Palermo</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E4E79'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='800' fill='%23ffffff'%3ECOT%3C/text%3E%3C/svg%3E" />
+  <meta name="description" content="Guida interattiva al metodo di studio e strumenti operativi del Centro Orientamento e Tutorato (COT) – Università degli Studi di Palermo." />
+  <link rel="stylesheet" href="./src/styles/tokens.css?v=4" />
+  <link rel="stylesheet" href="./src/styles/layout.css?v=4" />
+  <link rel="stylesheet" href="./src/styles/components.css?v=4" />
+  <link rel="stylesheet" href="./src/styles/print.css?v=4" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Salta al contenuto principale</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#/guida" class="brand-mark">
+        <span class="brand-crest" aria-hidden="true">COT</span>
+        <span class="brand-text">
+          <span class="brand-overline">UniPa · Centro Orientamento e Tutorato</span>
+          <span class="brand-title">Guida al Metodo di Studio</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Navigazione principale">
+        <a href="#/guida" class="nav-link is-active" data-nav-key="guida">Guida al Metodo</a>
+        <a href="#/guida/glossario" class="nav-link" data-nav-key="glossario">Glossario</a>
+        <a href="#/guida/risorse" class="nav-link" data-nav-key="risorse">Bibliografia &amp; COT</a>
+        <a href="#/dashboard" class="nav-link" data-nav-key="dashboard">Dashboard</a>
+        <a href="#/palestra/modulo-1" class="nav-link" data-nav-key="palestra">Palestra</a>
+        <a href="#/strumenti/focus" class="nav-link" data-nav-key="strumenti">Strumenti</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="open-search-btn" class="icon-btn" aria-label="Apri ricerca rapida nella guida">
+          <span aria-hidden="true">⌕</span> Cerca <span class="kbd-hint">Ctrl+K</span>
+        </button>
+        <button type="button" id="toggle-a11y-bar" class="icon-btn" aria-expanded="false" aria-controls="a11y-bar">
+          Aa Accessibilità
+        </button>
+      </div>
+    </div>
+
+    <div id="a11y-bar" class="a11y-bar" hidden>
+      <div class="a11y-bar-inner">
+        <div class="a11y-group" role="group" aria-label="Dimensione del testo">
+          <span class="a11y-label">Testo:</span>
+          <button type="button" class="btn-pill" data-pref-font="normal" aria-pressed="true">Normale</button>
+          <button type="button" class="btn-pill" data-pref-font="large" aria-pressed="false">Grande</button>
+          <button type="button" class="btn-pill" data-pref-font="xlarge" aria-pressed="false">Molto grande</button>
+        </div>
+
+        <div class="a11y-group">
+          <button type="button" id="pref-dsa-toggle" class="btn-pill" aria-pressed="false">
+            Alta Leggibilità / DSA
+          </button>
+          <button type="button" id="pref-dark-toggle" class="btn-pill" aria-pressed="false">
+            Tema Scuro / Riposo Visivo
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="main-shell" tabindex="-1">
+    <p class="muted">Caricamento della guida in corso...</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-logos-row">
+      <div class="footer-inst-card">
+        <img src="./assets/img/loghi-cot-unipa.png" alt="Università degli Studi di Palermo – Area didattica e servizi agli studenti – COT Centro Orientamento e Tutorato – UNIPA ORIENTA" />
+      </div>
+      <div class="footer-curator-card">
+        <img src="./assets/img/logo-luca-canduci.jpg" alt="Logo Dott. Luca Canduci Psicologo" />
+        <div class="footer-curator-text">
+          <strong>A cura del Dott. Luca Canduci</strong>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-inner">
+      <div class="footer-meta">
+        <strong>Università degli Studi di Palermo – Centro Orientamento e Tutorato (COT)</strong><br />
+        Servizio di Metodologia dello Studio e Tutorato · UNIPA ORIENTA · I tuoi progressi restano salvati sul tuo dispositivo, senza bisogno di registrarti.<br />
+        <span class="footer-contacts-line">
+          Tutorato: <a href="mailto:tutorato.cot@unipa.it">tutorato.cot@unipa.it</a> ·
+          Operatori: <a href="mailto:antoninoluca.canduci@unipa.it">antoninoluca.canduci@unipa.it</a> ·
+          <a href="mailto:valentina.macaluso04@unipa.it">valentina.macaluso04@unipa.it</a> ·
+          Tel: <a href="tel:09123865500">091 23865500</a>
+        </span>
+      </div>
+      <div class="footer-links">
+        <a href="#/guida/risorse">Sportello &amp; Contatti COT</a>
+        <a href="#/guida/glossario">Glossario</a>
+        <a href="https://www.unipa.it/strutture/orientamento/metodologia-e-tutorato/" target="_blank" rel="noopener noreferrer">Portale UniPa</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal Ricerca Istantanea -->
+  <div id="search-modal-backdrop" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="search-modal-label">
+    <div class="search-modal">
+      <div class="search-modal-head">
+        <label id="search-modal-label" for="global-search-input" class="sr-only">Cerca in tutta la Guida</label>
+        <input id="global-search-input" type="search" class="search-input" placeholder="Cerca un argomento, una tecnica o un autore (es. Cornell, orale, Pomodoro)..." />
+        <button type="button" id="close-search-btn" class="btn btn-secondary btn-sm">Chiudi</button>
+      </div>
+      <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Popover Contestuale Glossario -->
+  <div id="glossary-popover" class="glossary-popover" hidden role="dialog" aria-labelledby="popover-term-title">
+    <div class="glossary-popover-head">
+      <strong id="popover-term-title">Termine</strong>
+      <button type="button" id="popover-close-btn" class="btn btn-secondary btn-sm" style="min-height:28px; padding:2px 8px;" aria-label="Chiudi definizione">✕</button>
+    </div>
+    <p id="popover-term-body" style="margin:0 0 10px; font-size:0.86rem;"></p>
+    <div style="display:flex; gap:10px; flex-wrap:wrap; font-size:0.8rem;">
+      <a id="popover-term-section" href="#/guida">Approfondisci</a>
+      <a id="popover-term-glossary" href="#/guida/glossario">Vedi nel Glossario</a>
+    </div>
+  </div>
+
+  <script type="module" src="./src/app.js?v=4"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "title": "Come studi ora? Check-up Iniziale",
+  "subtitle": "Un'onesta fotografia delle tue abitudini attuali (Cap. 1.1): nessuna etichetta, solo dati utili per scegliere da dove partire.",
+  "sourceSectionId": "cap-1-1",
+  "scaleOptions": [
+    { "value": 0, "label": "Mai / Quasi mai" },
+    { "value": 1, "label": "A volte" },
+    { "value": 2, "label": "Spesso" },
+    { "value": 3, "label": "Quasi sempre" }
+  ],
+  "questions": [
+    {
+      "id": "q-rilettore",
+      "dimension": "rilettore",
+      "prompt": "Quando preparo un esame, la mia strategia principale consiste nel leggere e rileggere più volte il manuale o gli appunti finché le frasi non mi suonano familiari.",
+      "helperText": "Riflette l'abitudine alla rilettura passiva."
+    },
+    {
+      "id": "q-evidenziatore",
+      "dimension": "evidenziatore",
+      "prompt": "Alla fine di un capitolo la pagina è quasi tutta colorata, perché evidenzio già durante la prima lettura ciò che mi sembra importante.",
+      "helperText": "Riflette la sottolineatura immediata senza codifica selettiva."
+    },
+    {
+      "id": "q-maratoneta",
+      "dimension": "maratoneta",
+      "prompt": "Tendo a rimandare la parte intensa dello studio fino agli ultimi giorni prima dell'appello, facendo lunghe maratone e sacrificando sonno o pause.",
+      "helperText": "Riflette il ricorso al cramming sotto pressione."
+    },
+    {
+      "id": "q-copista",
+      "dimension": "copista",
+      "prompt": "Dedico moltissimo tempo a sbobinare parola per parola le lezioni o a ricopiare lunghi riassunti quasi identici al libro di testo.",
+      "helperText": "Riflette la trascrizione meccanica rispetto alla sintesi attiva."
+    },
+    {
+      "id": "q-output",
+      "dimension": "active_deficit",
+      "invertScore": true,
+      "prompt": "Durante le mie sessioni dedico tempo concreto all'output (ripetere a libro chiuso, fare schemi/domande, risolvere tracce o spiegare ad alta voce).",
+      "helperText": "Domanda 1 (Attività: input vs output, Cap. 1.1)."
+    },
+    {
+      "id": "q-fluidita",
+      "dimension": "fluidity_trap",
+      "prompt": "Preferisco che lo studio scorra fluido e rassicurante: quando devo fermarmi a sforzarmi di ricordare, penso di stare andando male o di non essere portato.",
+      "helperText": "Domanda 2 (Percezione: fluidità vs difficoltà desiderabile, Cap. 1.1)."
+    },
+    {
+      "id": "q-spiegazione",
+      "dimension": "recall_deficit",
+      "invertScore": true,
+      "prompt": "Il giorno dopo aver studiato un argomento, riesco a spiegarne i concetti chiave con parole semplici a chi non li conosce, senza guardare gli appunti.",
+      "helperText": "Domanda 3 (Risultato a libro chiuso, Cap. 1.1)."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "rilettore",
+      "name": "Il Rilettore Seriale",
+      "badge": "Trappola della familiarità",
+      "summary": "La rilettura ripetuta ti fa sentire sicuro perché le parole diventano familiari sulla pagina, ma all'esame – senza il testo davanti – il ricordo fatica a emergere.",
+      "growthMindsetTip": "Non hai bisogno di leggere più volte: hai bisogno di chiudere il libro prima. Sostituisci una rilettura con 10 minuti di richiamo attivo o con il metodo SQ3R.",
+      "recommendedModuleId": 2,
+      "recommendedSectionId": "cap-2-1",
+      "recommendedToolId": "cornell",
+      "recommendedToolTab": "cornell",
+      "ctaLabel": "Vai al Capitolo 2: Supera l'illusione della fluidità"
+    },
+    {
+      "id": "evidenziatore",
+      "name": "L'Evidenziatore Compulsivo",
+      "badge": "Sovraccarico visivo",
+      "summary": "Evidenziare dà la sensazione fisica di lavorare sul testo, ma colorare troppo o subito trasforma la pagina in rumore visivo senza attivare la rielaborazione profonda.",
+      "growthMindsetTip": "Prova la Sottolineatura Ritardata a massimo 3 colori: leggi tutto il paragrafo, individua il concetto chiave e solo alla fine evidenzia poche parole vitali.",
+      "recommendedModuleId": 2,
+      "recommendedSectionId": "cap-2-2",
+      "recommendedToolId": "cornell",
+      "recommendedToolTab": "cornell",
+      "ctaLabel": "Vai al Capitolo 2: Lettura Strategica SQ3R"
+    },
+    {
+      "id": "maratoneta",
+      "name": "Il Maratoneta Notturno (Cramming)",
+      "badge": "Emergenza e debito di sonno",
+      "summary": "Concentrare lo sforzo negli ultimi giorni alimenta ansia, debito di sonno e blackout in aula: il cervello non ha il tempo biologico di consolidare nella neocorteccia.",
+      "growthMindsetTip": "Spostati dal Quadrante 1 al Quadrante 2 della Matrice di Eisenhower con obiettivi S.M.A.R.T., blocchi Pomodoro e ripassi dilazionati.",
+      "recommendedModuleId": 1,
+      "recommendedSectionId": "cap-1-4-2",
+      "recommendedToolId": "pianificatore",
+      "recommendedToolTab": "eisenhower",
+      "ctaLabel": "Vai al Capitolo 1: Matrice di Eisenhower ed Energia"
+    },
+    {
+      "id": "copista",
+      "name": "Il Copista Instancabile",
+      "badge": "Trascrizione senza sintesi",
+      "summary": "Riscrivere interi capitoli o sbobinare parola per parola richiede enormi quantità di tempo ed energia, ma mantiene la mente su un livello passivo e meccanico.",
+      "growthMindsetTip": "Trasforma gli appunti in domande-guida e parole chiave usando il Metodo Cornell e la Doppia Codifica: meno testo da scrivere, molta più comprensione.",
+      "recommendedModuleId": 2,
+      "recommendedSectionId": "cap-2-4-1",
+      "recommendedToolId": "cornell",
+      "recommendedToolTab": "cornell",
+      "ctaLabel": "Vai al Capitolo 2: Metodo Cornell e Doppia Codifica"
+    },
+    {
+      "id": "strategico",
+      "name": "Studente-Regista in Costruzione",
+      "badge": "Buone basi metacognitive",
+      "summary": "Usi già con buona continuità strategie di output attivo e verifica a libro chiuso. Ora puoi rendere il tuo sistema ancora più solido con Ripetizione Dilazionata SM-2, Big Picture ed equilibrio psicofisico.",
+      "growthMindsetTip": "Consolida i ripassi a intervalli crescenti, allena il metodo P-E-C per l'esposizione e proteggi sonno, movimento e concentrazione profonda.",
+      "recommendedModuleId": 3,
+      "recommendedSectionId": "cap-3-1",
+      "recommendedToolId": "focus",
+      "recommendedToolTab": "pomodoro",
+      "ctaLabel": "Vai al Capitolo 3: Consolidamento e Metodo P-E-C"
+    }
+  ]
+}

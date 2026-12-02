@@ -1,0 +1,133 @@
+/* ==========================================================================
+   Stampa A4 Pulita – Guida al Metodo di Studio & Schede Operative COT UniPa
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 16mm 15mm;
+  }
+
+  html {
+    font-size: 11pt !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    line-height: 1.5 !important;
+  }
+
+  .skip-link,
+  .site-header,
+  .a11y-bar,
+  .reader-sidebar,
+  .mobile-toc-bar,
+  .section-actions,
+  .chapter-pager,
+  .site-footer,
+  .modal-backdrop,
+  .glossary-popover,
+  .trainer-top-switchers,
+  .trainer-tabs,
+  .filter-pills,
+  .color-brush-bar,
+  .no-print,
+  .btn {
+    display: none !important;
+  }
+
+  .main-shell {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .reader-layout {
+    display: block !important;
+  }
+
+  .chapter-hero {
+    background: #ffffff !important;
+    color: #1e4e79 !important;
+    border: 2px solid #1e4e79 !important;
+    box-shadow: none !important;
+    padding: 14pt !important;
+  }
+
+  .chapter-badge,
+  .chapter-time,
+  .chapter-subtitle {
+    color: #1e293b !important;
+  }
+
+  .section-card,
+  .subsection-block,
+  .callout-box,
+  .comparison-col,
+  .diagram-figure,
+  .homework-section,
+  .homework-item {
+    box-shadow: none !important;
+    background: #ffffff !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .table-scroll {
+    overflow: visible !important;
+  }
+
+  .cot-table thead th {
+    background: #1e4e79 !important;
+    color: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .glossary-inline-btn {
+    border-bottom: none !important;
+  }
+
+  /* Stampa Foglio Cornell e Matrice di Eisenhower in A4 */
+  .cornell-paper,
+  .eisen-card,
+  .trainer-stage-card {
+    box-shadow: none !important;
+    background: #ffffff !important;
+    border-color: #1e4e79 !important;
+  }
+
+  .cornell-header-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1.4fr 0.7fr !important;
+  }
+
+  .cornell-body-grid {
+    display: grid !important;
+    grid-template-columns: 32% 1fr !important;
+  }
+
+  .cornell-cues-col {
+    border-right: 2px solid #1e4e79 !important;
+    border-bottom: none !important;
+    padding: 10pt 10pt 10pt 0 !important;
+  }
+
+  .cornell-notes-col {
+    padding: 10pt 0 10pt 10pt !important;
+  }
+
+  .cornell-textarea,
+  .cornell-paper .search-input {
+    background: #ffffff !important;
+    color: #000000 !important;
+    border: none !important;
+    padding-left: 0 !important;
+  }
+
+  .eisen-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+  }
+}

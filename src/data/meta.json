@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "projectTitle": "Guida al Metodo di Studio",
+  "projectSubtitle": "Percorso scientifico e operativo in 4 Fasi per un apprendimento efficace, sostenibile e attivo",
+  "institution": {
+    "university": "Università degli Studi di Palermo",
+    "area": "Area Didattica e Servizi agli Studenti",
+    "center": "Centro Orientamento e Tutorato (COT)",
+    "sector": "Settore Orientamento, Convenzioni della Didattica e Tirocini",
+    "service": "Servizio di Metodologia dello Studio e Tutorato",
+    "program": "UNIPA ORIENTA",
+    "serviceDescription": "Il Servizio di Metodologia dello studio offre consulenze individuali per studenti con difficoltà, aiutandoli a definire un metodo efficace per superare gli esami. Durante gli incontri si utilizzano tecniche mirate per facilitare l'apprendimento. È rivolto a studenti in corso, fuori corso, con disabilità e neurodiversità.",
+    "contacts": {
+      "phone": "091 23865500",
+      "email": "tutorato.cot@unipa.it",
+      "operatorEmails": [
+        "antoninoluca.canduci@unipa.it",
+        "valentina.macaluso04@unipa.it"
+      ],
+      "websiteUrl": "https://www.unipa.it/strutture/orientamento/metodologia-e-tutorato/"
+    },
+    "curator": {
+      "credit": "A cura del Dott. Luca Canduci",
+      "institutionalBanner": "./assets/img/loghi-cot-unipa.png",
+      "curatorLogo": "./assets/img/logo-luca-canduci.jpg"
+    }
+  },
+  "coreObjectives": [
+    {
+      "id": "efficace",
+      "label": "Efficace",
+      "description": "Per ottenere risultati solidi dando valore al tuo tempo, basandosi su strategie validate dalla ricerca cognitiva."
+    },
+    {
+      "id": "sostenibile",
+      "label": "Sostenibile",
+      "description": "Per rispettare i tuoi ritmi energetici e biologici e prevenire lo stress eccessivo e il burnout."
+    },
+    {
+      "id": "attivo",
+      "label": "Attivo",
+      "description": "Per smettere di subire lo studio in modo passivo e diventarne protagonista e regista consapevole."
+    }
+  ],
+  "diagnosticCompass": {
+    "title": "Come usare questa guida",
+    "subtitle": "Non è obbligatorio leggere tutto in ordine. Usa questa guida come una cassetta degli attrezzi: prendi ciò che ti serve nel momento in cui ne hai bisogno per sbloccare il tuo potenziale.",
+    "items": [
+      {
+        "id": "compass-1",
+        "situation": "Ti senti bloccato, disorganizzato o sopraffatto",
+        "targetModuleId": 1,
+        "targetLabel": "Capitolo 1",
+        "whatYouFind": "Strategie per pianificare, gestire il tempo e l'energia e trovare la giusta mentalità (Mindset).",
+        "relatedToolId": "pianificatore"
+      },
+      {
+        "id": "compass-2",
+        "situation": "Leggi tanto ma ti sembra di non capire o trattenere nulla",
+        "targetModuleId": 2,
+        "targetLabel": "Capitolo 2",
+        "whatYouFind": "Tecniche per abbandonare la lettura passiva e prendere appunti che funzionano davvero.",
+        "relatedToolId": "cornell"
+      },
+      {
+        "id": "compass-3",
+        "situation": "Studi, ma all'esame la mente si svuota o fai scena muta",
+        "targetModuleId": 3,
+        "targetLabel": "Capitolo 3",
+        "whatYouFind": "Metodi per memorizzare a lungo termine, simulare la prova e gestire l'ansia da prestazione.",
+        "relatedToolId": "focus"
+      },
+      {
+        "id": "compass-4",
+        "situation": "Fai fatica a concentrarti o a gestire le distrazioni",
+        "targetModuleId": 4,
+        "targetLabel": "Capitolo 4",
+        "whatYouFind": "Consigli su ambiente, uso etico degli strumenti digitali e benessere psicofisico.",
+        "relatedToolId": "diario"
+      }
+    ]
+  },
+  "phasesSummary": [
+    {
+      "moduleId": 1,
+      "code": "Fase 1",
+      "title": "Consapevolezza e Pianificazione",
+      "subtitle": "Le Fondamenta del Successo",
+      "accentHex": "#3699E7",
+      "summary": "Partiamo dalle fondamenta. Prima di aprire il libro, impariamo a conoscere le nostre abitudini attuali, a gestire le energie e a organizzare il lavoro per non navigare a vista."
+    },
+    {
+      "moduleId": 2,
+      "code": "Fase 2",
+      "title": "Apprendimento Attivo e Profondo",
+      "subtitle": "Costruire la Conoscenza",
+      "accentHex": "#7CB342",
+      "summary": "Entriamo nel vivo. Abbandoniamo l'evidenziatore compulsivo per passare a tecniche che stimolano davvero il cervello, trasformando le informazioni in conoscenza solida."
+    },
+    {
+      "moduleId": 3,
+      "code": "Fase 3",
+      "title": "Memorizzazione, Consolidamento e Flessibilità",
+      "subtitle": "Rendere la Conoscenza Duratura",
+      "accentHex": "#F39C12",
+      "summary": "Costruiamo la durata. Scopriremo come contrastare la naturale tendenza a dimenticare, creare visioni d'insieme e prepararsi efficacemente alle sfide dell'esame scritto o orale."
+    },
+    {
+      "moduleId": 4,
+      "code": "Fase 4",
+      "title": "Benessere, Sistema e Strumenti",
+      "subtitle": "Creare il Tuo Ecosistema di Apprendimento",
+      "accentHex": "#E04F6E",
+      "summary": "Chiudiamo il cerchio. Integriamo tutto in un sistema sostenibile, usando le nuove tecnologie e l'IA in modo etico e curando il benessere psicofisico, vero motore di tutto."
+    }
+  ],
+  "downloads": [
+    {
+      "id": "cornell-template-docx",
+      "title": "Modello Appunti Cornell (Formato Word .docx)",
+      "description": "Template stampabile e modificabile suddiviso in Colonna Parole chiave/Domande, Area Appunti e Fascia Riassunto.",
+      "fileName": "Modello Cornell word.docx",
+      "relatedSectionId": "cap-2-4-1"
+    }
+  ]
+}

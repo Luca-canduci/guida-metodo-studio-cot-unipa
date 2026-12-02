@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 1,
+  "terms": [
+    {
+      "termId": "term-cramming",
+      "term": "Cramming",
+      "shortDef": "Studio concentrato e frenetico negli ultimi giorni prima dell'esame, inefficace per la memoria a lungo termine.",
+      "fullDef": "Strategia tipica del 'Maratoneta Notturno': rimandare lo studio fino a ridosso dell'esame per poi immergersi in sessioni totalizzanti sacrificando sonno e pause. Produce un apprendimento fragile e rapido da dimenticare.",
+      "moduleId": 1,
+      "sectionId": "cap-1-1"
+    },
+    {
+      "termId": "term-metacognizione",
+      "term": "Metacognizione",
+      "shortDef": "Capacità di 'pensare sul proprio pensiero', osservando e regolando il proprio apprendimento in tempo reale.",
+      "fullDef": "Concetto formalizzato da John Flavell (1979): consiste nella consapevolezza e nel controllo dei propri processi cognitivi attraverso tre fasi cicliche: Pianificazione (prima), Monitoraggio (durante) e Valutazione (dopo lo studio).",
+      "moduleId": 1,
+      "sectionId": "cap-1-2"
+    },
+    {
+      "termId": "term-studente-regista",
+      "term": "Studente-Regista",
+      "shortDef": "Metafora dello studente metacognitivo che pianifica, monitora e adatta la propria strategia di studio.",
+      "fullDef": "A differenza dell'apprendimento meccanico (l'attore che ripete passivamente un copione), lo studente-regista mantiene una visione d'insieme, verifica sul campo se l'obiettivo è raggiunto e modifica la strategia in corsa.",
+      "moduleId": 1,
+      "sectionId": "cap-1-2"
+    },
+    {
+      "termId": "term-fixed-mindset",
+      "term": "Fixed Mindset (Mentalità Fissa)",
+      "shortDef": "Convinzione che intelligenza e talento siano tratti innati e immutabili.",
+      "fullDef": "Chi opera da un mindset fisso (Dweck, 2016) vede le sfide come minacce, vive l'errore come un verdetto definitivo sulla propria persona, considera lo sforzo segno di incapacità e si rifugia in frasi autolimitanti.",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-1"
+    },
+    {
+      "termId": "term-growth-mindset",
+      "term": "Growth Mindset (Mentalità di Crescita)",
+      "shortDef": "Certezza che le abilità possano essere sviluppate con impegno, strategie efficaci e analisi degli errori.",
+      "fullDef": "Fondata sulla neuroplasticità cerebrale (Dweck, 2016), interpreta le sfide come allenamento, l'errore come dato diagnostico prezioso e il 'non ci riesco' come 'non ci riesco ancora'.",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2"
+    },
+    {
+      "termId": "term-neuroplasticita",
+      "term": "Neuroplasticità",
+      "shortDef": "Proprietà del cervello di cambiare fisicamente creando nuove connessioni sinaptiche quando impariamo.",
+      "fullDef": "Base neuroscientifica del Growth Mindset: il cervello non è un organo statico ma si rimodella creando e rafforzando connessioni neuronali ogni volta che affrontiamo uno sforzo cognitivo costruttivo.",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2"
+    },
+    {
+      "termId": "term-falso-growth-mindset",
+      "term": "Falso Growth Mindset",
+      "shortDef": "Adozione superficiale del linguaggio della crescita senza cambiare convinzioni né strategie.",
+      "fullDef": "Concetto introdotto da Carol Dweck: lodare lo sforzo fine a sé stesso, anche quando è inefficace e non porta a miglioramenti reali, invece di usarlo per individuare strategie più adatte.",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2"
+    },
+    {
+      "termId": "term-ritmi-ultradiani",
+      "term": "Ritmi Ultradiani",
+      "shortDef": "Cicli naturali di fluttuazione dell'energia cerebrale nell'arco della giornata.",
+      "fullDef": "Mappare i propri picchi e cali energetici (tramite il Diario di Studio) consente di allocare il lavoro profondo (Deep Work) alle ore di massima lucidità e i compiti meccanici alle fasi di minore energia.",
+      "moduleId": 1,
+      "sectionId": "cap-1-4"
+    },
+    {
+      "termId": "term-obiettivi-smart",
+      "term": "Obiettivi S.M.A.R.T.",
+      "shortDef": "Criteri per definire traguardi di studio Specifici, Misurabili, Raggiungibili, Rilevanti e Definiti nel Tempo.",
+      "fullDef": "Acronimo di Specific, Measurable, Achievable, Relevant, Time-bound. Trasforma intenzioni vaghe ('studiare di più') in impegni concreti, realistici e verificabili.",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-1"
+    },
+    {
+      "termId": "term-matrice-eisenhower",
+      "term": "Matrice di Eisenhower",
+      "shortDef": "Bussola decisionale a 4 quadranti che incrocia Importanza e Urgenza per sconfiggere la tirannia dell'urgenza.",
+      "fullDef": "Permette di distinguere Emergenze (Q1), Pianificazione strategica (Q2), Interruzioni (Q3) e Distrazioni (Q4). L'obiettivo dello studente è investire il grosso delle energie nel Quadrante 2 (Importante ma Non Urgente).",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-2"
+    },
+    {
+      "termId": "term-tecnica-pomodoro",
+      "term": "Tecnica del Pomodoro & Defaticamento Naturale",
+      "shortDef": "Alternanza di sprint di lavoro focalizzato (es. 25 o 45 min) e pause vere lontane dagli schermi.",
+      "fullDef": "Sviluppata da Francesco Cirillo (2018): 4 blocchi di lavoro intenso separati da 5 minuti di recupero attivo, seguiti da una pausa lunga di 15-30 minuti. Per un vero recupero neurale le pause devono escludere smartphone e social.",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-3"
+    },
+    {
+      "termId": "term-illusione-fluidita",
+      "term": "Illusione della Fluidità",
+      "shortDef": "Trappola cognitiva per cui la familiarità visiva con un testo viene scambiata per vera comprensione.",
+      "fullDef": "Rileggendo o sottolineando passivamente, le parole diventano familiari e il cervello invia un falso segnale di padronanza ('lo riconosco, quindi lo so') che crolla al momento del recupero a libro chiuso.",
+      "moduleId": 2,
+      "sectionId": "cap-2-1"
+    },
+    {
+      "termId": "term-difficolta-desiderabile",
+      "term": "Difficoltà Desiderabile",
+      "shortDef": "Sforzo cognitivo intenzionale che rende più faticoso lo studio immediato ma molto più solido il ricordo futuro.",
+      "fullDef": "Concetto introdotto da Robert Bjork (Bjork & Bjork, 1992): inserire ostacoli costruttivi (come spiegare a libro chiuso o testarsi) rafforza le connessioni neuronali e garantisce apprendimento duraturo.",
+      "moduleId": 2,
+      "sectionId": "cap-2-1"
+    },
+    {
+      "termId": "term-active-recall",
+      "term": "Active Recall & Testing Effect",
+      "shortDef": "Richiamo attivo delle informazioni dalla memoria senza aiuti, che potenzia la ritenzione fino all'80%.",
+      "fullDef": "L'apprendimento si consolida quando tiriamo fuori le informazioni dalla memoria anziché limitarci a introdurle. Ogni tentativo di recupero riscrive e rafforza la traccia mnestica (Testing Effect, Roediger & Karpicke, 2006).",
+      "moduleId": 2,
+      "sectionId": "cap-2-1"
+    },
+    {
+      "termId": "term-tecnica-feynman",
+      "term": "Tecnica di Feynman",
+      "shortDef": "Spiegare un concetto a libro chiuso con parole proprie e semplici per smascherare eventuali lacune.",
+      "fullDef": "Immagina di spiegare l'argomento a chi non lo conosce affatto: i punti in cui ti blocchi o devi ricorrere al gergo meccanico del manuale indicano esattamente cosa devi approfondire.",
+      "moduleId": 2,
+      "sectionId": "cap-2-1"
+    },
+    {
+      "termId": "term-sq3r",
+      "term": "Metodo SQ3R",
+      "shortDef": "Lettura strategica in 5 fasi: Survey (Ispeziona), Question (Domanda), Read (Leggi), Recite (Ripeti), Review (Rivedi).",
+      "fullDef": "Ideato da Francis P. Robinson (1970) per trasformare la lettura di capitoli densi in un'indagine attiva guidata da domande scritte e verifica finale a libro chiuso.",
+      "moduleId": 2,
+      "sectionId": "cap-2-2"
+    },
+    {
+      "termId": "term-carico-cognitivo",
+      "term": "Teoria del Carico Cognitivo",
+      "shortDef": "Gestione dello spazio limitato della memoria di lavoro riducendo il carico estraneo per favorire quello pertinente.",
+      "fullDef": "Formulata da John Sweller (1988): distingue Carico Intrinseco (difficoltà della materia, gestibile tramite chunking), Carico Estraneo (distrazioni e disordine, da azzerare) e Carico Pertinente (schemi e collegamenti, da massimizzare).",
+      "moduleId": 2,
+      "sectionId": "cap-2-3"
+    },
+    {
+      "termId": "term-chunking",
+      "term": "Chunking (Frammentazione)",
+      "shortDef": "Scomposizione di capitoli o problemi complessi in micro-unità più piccole e gestibili dalla memoria di lavoro.",
+      "fullDef": "Strategia chiave per gestire il Carico Intrinseco senza saturare la 'scrivania mentale' della memoria di lavoro (Miller, 1956; Sweller, 1988).",
+      "moduleId": 2,
+      "sectionId": "cap-2-3"
+    },
+    {
+      "termId": "term-metodo-cornell",
+      "term": "Metodo Cornell",
+      "shortDef": "Sistema di appunti diviso in Area Note (destra), Colonna Indizi/Domande (sinistra) e Fascia Riassunto (in basso).",
+      "fullDef": "Ideato da Walter Pauk alla Cornell University (2001): trasforma il foglio in uno strumento di ripasso attivo coprendo la colonna destra e testandosi con le domande a sinistra.",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-1"
+    },
+    {
+      "termId": "term-doppia-codifica",
+      "term": "Teoria della Doppia Codifica",
+      "shortDef": "Combinare canale verbale (parole) e canale visivo (schemi, simboli, mappe) per creare due tracce mnemoniche.",
+      "fullDef": "Formulata da Allan Paivio (1990): associare definizioni testuali a rappresentazioni grafiche raddoppia le vie di accesso al ricordo durante l'esame.",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2"
+    },
+    {
+      "termId": "term-mappe-mentali-concettuali",
+      "term": "Mappa Mentale vs Mappa Concettuale",
+      "shortDef": "La mappa mentale è radiale con singole parole chiave e colori; la mappa concettuale è gerarchica con nodi brevi e parole-legame esplicite.",
+      "fullDef": "La Mappa Mentale (Tony Buzan) parte da un centro con rami colorati e una sola parola chiave per ramo per brainstorming e orientamento iniziale; la Mappa Concettuale (Joseph Novak) organizza gerarchicamente nodi brevi collegati da frecce con parole-legame ('determina', 'si distingue da') formando proposizioni verificabili per preparare scritti e orali.",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2"
+    },
+    {
+      "termId": "term-curva-oblio",
+      "term": "Curva dell'Oblio",
+      "shortDef": "Modello di Hermann Ebbinghaus che descrive il rapido decadimento iniziale della memoria senza ripassi.",
+      "fullDef": "Scoperta nel 1885 su sillabe senza senso: si può dimenticare fino al 50-80% di nuove informazioni entro 24 ore se non si interviene con richiami attivi distribuiti nel tempo.",
+      "moduleId": 3,
+      "sectionId": "cap-3-1"
+    },
+    {
+      "termId": "term-spaced-repetition",
+      "term": "Spaced Repetition (Ripetizione Dilazionata) & SRS",
+      "shortDef": "Ripassare un concetto a intervalli crescenti nel tempo per appiattire la curva dell'oblio.",
+      "fullDef": "Contrapposta al cramming, distribuisce i ripassi (es. 24h, 3-4 gg, 7-10 gg, 3-4 settimane). I software SRS automatizzano questi intervalli calcolando la prossima scadenza in base alla padronanza dimostrata (Cepeda et al., 2006).",
+      "moduleId": 3,
+      "sectionId": "cap-3-1"
+    },
+    {
+      "termId": "term-big-picture",
+      "term": "Big Picture (Visione d'Insieme)",
+      "shortDef": "Mappa concettuale globale dell'intero programma d'esame costruita dal generale al particolare.",
+      "fullDef": "Partendo dal syllabus ('stele di Rosetta') e dai 3-7 pilastri del corso, collega rami e dettagli evidenziando relazioni trasversali per navigare con sicurezza durante l'esame.",
+      "moduleId": 3,
+      "sectionId": "cap-3-2"
+    },
+    {
+      "termId": "term-analisi-errore",
+      "term": "Analisi dell'Errore (Scritto e Orale)",
+      "shortDef": "Diagnosi sistematica degli errori dopo una simulazione scritta o orale per distinguerne la causa e scegliere l'azione correttiva.",
+      "fullDef": "Classifica ogni sbaglio nel Diario degli Errori in 4 categorie: Conoscenza (ristudiare con SQ3R/Feynman), Richiamo/lapsus (intensificare flashcard SRS e simulazioni cronometrate), Applicazione (esercizi e casi pratici 'cosa cambia se...') o Distrazione/Ascolto (lettura lenta delle tracce scritte o verifica della domanda all'orale).",
+      "moduleId": 3,
+      "sectionId": "cap-3-3"
+    },
+    {
+      "termId": "term-box-breathing",
+      "term": "Box Breathing (Respirazione a Scatola)",
+      "shortDef": "Tecnica di regolazione fisiologica 4-4-4-4 per calmare il sistema nervoso simpatico sotto pressione.",
+      "fullDef": "Consiste nell'inspirare per 4 secondi, trattenere per 4 secondi, espirare per 4 secondi e trattenere a vuoto per 4 secondi per 1-2 minuti prima dello scritto o in corridoio prima del colloquio orale.",
+      "moduleId": 3,
+      "sectionId": "cap-3-4"
+    },
+    {
+      "termId": "term-grounding-fisico",
+      "term": "Ancoraggio Fisico (Grounding)",
+      "shortDef": "Tecnica corporea per riportare l'attenzione dai pensieri ansiosi al momento presente durante prove scritte e orali.",
+      "fullDef": "Allo scritto si percepiscono il peso sulla sedia, i piedi a terra e la penna tra le dita; all'orale si ancora la postura (piedi ben piantati, mani composte, spalle rilassate, sguardo calmo verso il docente) per stabilizzare voce e lucidità.",
+      "moduleId": 3,
+      "sectionId": "cap-3-4"
+    },
+    {
+      "termId": "term-triage-priming",
+      "term": "Triage Strategico, Micro-Regia Orale & Priming",
+      "shortDef": "Gestione iniziale della prova scritta (Triage) e del colloquio orale (3-5s di pausa P-E-C), sfruttando l'innesco mnemonico (Priming).",
+      "fullDef": "Nello scritto si leggono subito tutte le domande iniziando da una sicura; in caso di blocco ci si sposta per innescare il ricordo (Priming). Nell'orale si fa una Micro-Regia silenziosa di 3-5s per ordinare P-E-C prima di parlare e, in caso di vuoto, si dichiara la cornice della Big Picture per riattivare i nodi contigui.",
+      "moduleId": 3,
+      "sectionId": "cap-3-4"
+    },
+    {
+      "termId": "term-metodo-pec",
+      "term": "Metodo P-E-C (Punto – Evidenza – Connessione)",
+      "shortDef": "Struttura argomentativa in tre mosse per risposte d'esame scritte e orali chiare, fondate e ad alta padronanza.",
+      "fullDef": "P = tesi diretta nella prima frase (o 'titolo parlato' all'orale); E = 2-3 prove, norme, date o esempi mirati; C = collegamento trasversale con la Big Picture del programma o applicazioni critiche.",
+      "moduleId": 3,
+      "sectionId": "cap-3-4"
+    },
+    {
+      "termId": "term-sistema-glinfatico",
+      "term": "Sistema Glinfatico",
+      "shortDef": "Sistema di pulizia cerebrale che elimina durante il sonno profondo gli scarti metabolici accumulati nella veglia.",
+      "fullDef": "Durante le fasi profonde del sonno, oltre a consolidare i ricordi dall'ippocampo alla neocorteccia, il cervello attiva il sistema glinfatico prevenendo annebbiamento mentale e cali di attenzione (Walker, 2017).",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-1"
+    },
+    {
+      "termId": "term-bdnf",
+      "term": "BDNF (Brain-Derived Neurotrophic Factor)",
+      "shortDef": "Proteina stimolata dall'attività fisica aerobica che favorisce sopravvivenza neuronale e neurogenesi.",
+      "fullDef": "Chiamata metaforicamente 'fertilizzante per i neuroni': anche camminate regolari e pause attive stimolano il flusso cerebrale e il rilascio di BDNF nell'ippocampo.",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-3"
+    },
+    {
+      "termId": "term-mindfulness",
+      "term": "Mindfulness",
+      "shortDef": "Allenamento intenzionale dell'attenzione al respiro per rafforzare la corteccia prefrontale e gestire le distrazioni.",
+      "fullDef": "Non consiste nello 'svuotare la mente', ma nel notare quando la mente vaga e riportarla con gentilezza sul respiro senza giudizio, allenando il muscolo attentivo (Hölzel et al., 2011).",
+      "moduleId": 4,
+      "sectionId": "cap-4-2"
+    },
+    {
+      "termId": "term-deep-work",
+      "term": "Deep Work (Lavoro Profondo)",
+      "shortDef": "Studio ad alta concentrazione protetto da spazio essenziale, barriere digitali e rituali di innesco.",
+      "fullDef": "Concetto di Cal Newport (2016): proteggere la capacità cognitiva azzerando le interruzioni (telefono in un'altra stanza, PC blindato) e creando una routine fissa d'inizio.",
+      "moduleId": 4,
+      "sectionId": "cap-4-2"
+    },
+    {
+      "termId": "term-grounding-ia",
+      "term": "Grounding Documentale (IA ancorata alle fonti)",
+      "shortDef": "Modalità in cui un sistema di chat documentale risponde solo sui materiali caricati dallo studente citandone i passaggi.",
+      "fullDef": "A differenza dei chatbot generalisti che pescano dal web, l'ancoraggio alle fonti limita le risposte a PDF, slide o dispense forniti dall'utente, riducendo il rischio di invenzioni.",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-3"
+    },
+    {
+      "termId": "term-ai-hallucinations",
+      "term": "AI Hallucinations",
+      "shortDef": "Generazione di informazioni false, inventate o fuorvianti presentate dall'IA con apparente sicurezza.",
+      "fullDef": "Poiché i modelli linguistici generano pattern statistici e non verificano la verità, possono inventare dati o fonti bibliografiche senza DOI. Richiede fact-checking sistematico su fonti accademiche.",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4"
+    },
+    {
+      "termId": "term-over-reliance",
+      "term": "Over-reliance e Atrofia Cognitiva",
+      "shortDef": "Dipendenza eccessiva dall'IA che riduce pensiero critico, ritenzione mnemonica e capacità di studio autonomo.",
+      "fullDef": "Delegare all'IA lo sforzo cognitivo iniziale atrofizza le competenze analitiche. Si previene mantenendo sessioni di studio completamente 'AI-free' e applicando il framework Intenzione–Verifica–Originalità.",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4"
+    },
+    {
+      "termId": "term-time-blocking",
+      "term": "Time Blocking",
+      "shortDef": "Tecnica di pianificazione che assegna compiti specifici a blocchi orari definiti sul calendario.",
+      "fullDef": "Superiore alla semplice lista di cose da fare perché alloca realisticamente studio, pause attive, movimento, riposo e vita sociale in base ai propri ritmi energetici.",
+      "moduleId": 4,
+      "sectionId": "cap-4-5"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "schemaVersion": 1,
+  "cards": [
+    {
+      "cardId": "fc-m1-01",
+      "moduleId": 1,
+      "sectionId": "cap-1-1",
+      "topic": "Profili dello Studente",
+      "front": "Qual è il limite principale dei quattro profili istintivi dello studente (Rilettore Seriale, Evidenziatore Compulsivo, Maratoneta Notturno, Copista Instancabile)?",
+      "back": "Privilegiano l'input passivo o il cramming sotto pressione rispetto all'elaborazione attiva e al richiamo dalla memoria, generando familiarità apparente o stress senza consolidamento duraturo.",
+      "keyHint": "Input vs Output e trappola della familiarità."
+    },
+    {
+      "cardId": "fc-m1-02",
+      "moduleId": 1,
+      "sectionId": "cap-1-1",
+      "topic": "Auto-valutazione",
+      "front": "Quali sono le tre domande diagnostiche da porsi dopo una sessione di studio secondo il Capitolo 1.1?",
+      "back": "1) Attività: ho dedicato più tempo all'input o all'output? 2) Percezione: lo studio è sembrato troppo fluido o ha richiesto una difficoltà desiderabile? 3) Risultato: saprei spiegarlo a un non esperto senza appunti?",
+      "keyHint": "Attività, Percezione, Risultato."
+    },
+    {
+      "cardId": "fc-m1-03",
+      "moduleId": 1,
+      "sectionId": "cap-1-2",
+      "topic": "Metacognizione",
+      "front": "Che cos'è la Metacognizione e perché usa la metafora dello Studente-Regista?",
+      "back": "È la capacità di 'pensare sul proprio pensiero' (Flavell, 1979): osservare, monitorare e regolare i propri processi mentali. Come un regista, lo studente mantiene la visione d'insieme e adatta le strategie in tempo reale.",
+      "keyHint": "Pensare sul proprio pensiero + visione d'insieme."
+    },
+    {
+      "cardId": "fc-m1-04",
+      "moduleId": 1,
+      "sectionId": "cap-1-2-1",
+      "topic": "Ciclo Metacognitivo",
+      "front": "Quali sono le tre fasi del ciclo metacognitivo e cosa si fa nella fase di Pianificazione (Prima dello studio)?",
+      "back": "Le tre fasi sono Pianificazione (Prima), Monitoraggio (Durante) e Valutazione (Dopo). Prima dello studio si definisce un obiettivo specifico, si attivano le conoscenze pregresse, si sceglie la strategia adatta e si stimano i tempi.",
+      "keyHint": "Prima, Durante, Dopo."
+    },
+    {
+      "cardId": "fc-m1-05",
+      "moduleId": 1,
+      "sectionId": "cap-1-2-2",
+      "topic": "Monitoraggio e Valutazione",
+      "front": "Quali segnali controlla lo Studente-Regista durante e dopo la sessione di studio?",
+      "back": "Durante: verifica la comprensione a testo coperto, monitora le distrazioni riportando con gentilezza l'attenzione e valuta se la tecnica funziona. Dopo: verifica il raggiungimento dell'obiettivo, analizza ostacoli/successi e pianifica il miglioramento successivo.",
+      "keyHint": "Test di comprensione, attenzione e miglioramento continuo."
+    },
+    {
+      "cardId": "fc-m1-06",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-1",
+      "topic": "Fixed vs Growth Mindset",
+      "front": "Come interpreta sfide, errori e sforzo chi opera con un Fixed Mindset (Mentalità Fissa) rispetto al Growth Mindset?",
+      "back": "Il Fixed Mindset vede l'intelligenza come fissa: sfide come minacce, errori come verdetti personali e sforzo come incapacità. Il Growth Mindset (basato sulla neuroplasticità) vede sfide come allenamento, errori come informazioni diagnostiche e sforzo come costruttore di sinapsi.",
+      "keyHint": "Verdetto vs informazione; tratto immutabile vs neuroplasticità."
+    },
+    {
+      "cardId": "fc-m1-07",
+      "moduleId": 1,
+      "sectionId": "cap-1-3-2",
+      "topic": "Falso Growth Mindset",
+      "front": "Che cos'è il 'Falso Growth Mindset' descritto da Carol Dweck?",
+      "back": "È l'adozione superficiale di frasi positive o la lode dello sforzo fine a sé stesso, anche quando è inefficace e non produce progressi, senza cambiare convinzioni né correggere la strategia di studio.",
+      "keyHint": "Sforzo fine a sé stesso vs sforzo per migliorare strategia."
+    },
+    {
+      "cardId": "fc-m1-08",
+      "moduleId": 1,
+      "sectionId": "cap-1-4",
+      "topic": "Gestione dell'Energia",
+      "front": "Perché conviene passare dalla 'gestione del tempo' alla 'gestione dell'energia' (ritmi ultradiani)?",
+      "back": "Perché non tutte le ore rendono allo stesso modo: mappare i propri picchi e cali energetici permette di collocare lo studio analitico complesso (Deep Work) nei picchi, i compiti meccanici nelle fasi Low Energy e programmare pause di ricarica nei cali.",
+      "keyHint": "Deep Work, Compiti Meccanici (Low Energy), Ricarica Strategica."
+    },
+    {
+      "cardId": "fc-m1-09",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-1",
+      "topic": "Obiettivi S.M.A.R.T.",
+      "front": "Cosa indica ciascuna lettera dell'acronimo S.M.A.R.T. nella pianificazione dello studio?",
+      "back": "S = Specifico (chiaro e non ambiguo), M = Misurabile (traguardo verificabile), A = Raggiungibile (calibrato sulle energie reali), R = Rilevante (decisivo per l'esame), T = Definito nel Tempo (scadenza precisa).",
+      "keyHint": "Specific, Measurable, Achievable, Relevant, Time-bound."
+    },
+    {
+      "cardId": "fc-m1-10",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-2",
+      "topic": "Matrice di Eisenhower",
+      "front": "Quali sono i 4 quadranti della Matrice di Eisenhower e su quale dovrebbe concentrarsi lo studente?",
+      "back": "Q1 Importante & Urgente (Crisi), Q2 Importante & Non Urgente (Pianificazione e crescita), Q3 Non Importante & Urgente (Interruzioni), Q4 Non Importante & Non Urgente (Distrazioni). Bisogna investire nel Q2 per prevenire le crisi del Q1.",
+      "keyHint": "Vincere la 'tirannia dell'urgenza' investendo in Q2."
+    },
+    {
+      "cardId": "fc-m1-11",
+      "moduleId": 1,
+      "sectionId": "cap-1-4-3",
+      "topic": "Tecnica del Pomodoro",
+      "front": "Quali sono i ritmi standard della Tecnica del Pomodoro e cosa rende davvero efficace la pausa breve?",
+      "back": "Sprint di 25 min + pausa breve di 5 min (modulabili es. 40/10 o 50/15); ogni 4 blocchi, pausa lunga di 15-30 min. La pausa è efficace solo con Defaticamento Naturale lontano da smartphone e social (alzarsi, bere acqua, guardare lontano).",
+      "keyHint": "4 blocchi + pausa lunga; recupero attivo senza schermi."
+    },
+    {
+      "cardId": "fc-m1-12",
+      "moduleId": 1,
+      "sectionId": "cap-1-5",
+      "topic": "Diario di Studio",
+      "front": "Quali quattro dati oggettivi aiuta a monitorare il Diario di Studio settimanale?",
+      "back": "1) Tempo di studio reale al netto delle distrazioni, 2) Frequenza e reale efficacia delle pause, 3) Avanzamento sugli obiettivi S.M.A.R.T. prefissati, 4) Picchi/cali energetici e pensieri Fixed da riformulare.",
+      "keyHint": "Quaderno di laboratorio su te stesso: coerenza batte perfezione."
+    },
+    {
+      "cardId": "fc-m2-01",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "topic": "Illusione della Fluidità",
+      "front": "Cos'è l'illusione della fluidità e perché la rilettura continua ci inganna?",
+      "back": "È una trappola cognitiva per cui il cervello, riconoscendo parole già viste sulla pagina (familiarità percettiva), genera un falso senso di padronanza che crolla al momento di recuperare le informazioni a libro chiuso.",
+      "keyHint": "Riconoscere ≠ sapere."
+    },
+    {
+      "cardId": "fc-m2-02",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "topic": "Difficoltà Desiderabile",
+      "front": "Cosa intende Robert Bjork per 'Difficoltà Desiderabile' (Desirable Difficulty)?",
+      "back": "L'introduzione intenzionale di uno sforzo costruttivo nello studio (come richiamare a memoria o spiegare a parole proprie) che rallenta la percezione immediata ma crea connessioni neurali più forti e durature.",
+      "keyHint": "Fatica produttiva = segnale di apprendimento profondo."
+    },
+    {
+      "cardId": "fc-m2-03",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "topic": "Active Recall & Testing Effect",
+      "front": "Cosa afferma il Testing Effect e qual è la sequenza in 3 passi dell'Active Recall?",
+      "back": "Ogni sforzo di recupero dalla memoria riscrive e potenzia la traccia mnestica (ritenzione fino all'80% contro il 34% dei metodi passivi). Sequenza: 1) Lettura, 2) Richiamo a materiale chiuso, 3) Verifica sulla fonte.",
+      "keyHint": "Tirare fuori le informazioni anziché limitarsi a rileggerle."
+    },
+    {
+      "cardId": "fc-m2-04",
+      "moduleId": 2,
+      "sectionId": "cap-2-1",
+      "topic": "Tecnica di Feynman",
+      "front": "Come si applica la Tecnica di Feynman (e la variante del Foglio Bianco) per smascherare le lacune?",
+      "back": "Chiudi il testo e spiega il concetto ad alta voce con parole tue semplici, come a chi non conosce la materia (o scrivendolo su un foglio bianco). Dove ti blocchi o copi il gergo del manuale hai trovato la lacuna su cui tornare.",
+      "keyHint": "Spiegare semplice a libro chiuso rivela cosa manca davvero."
+    },
+    {
+      "cardId": "fc-m2-05",
+      "moduleId": 2,
+      "sectionId": "cap-2-2",
+      "topic": "Metodo SQ3R",
+      "front": "Quali sono i 5 passi del Metodo SQ3R ideato da Francis P. Robinson?",
+      "back": "S = Survey (Ispeziona titoli/grafici in 5-10 min), Q = Question (trasforma i titoli in domande scritte), R = Read (leggi cercando le risposte), R = Recite (ripeti a libro chiuso con parole tue), R = Review (revisione finale delle domande).",
+      "keyHint": "Survey, Question, Read, Recite, Review."
+    },
+    {
+      "cardId": "fc-m2-06",
+      "moduleId": 2,
+      "sectionId": "cap-2-2",
+      "topic": "Lettura Strategica",
+      "front": "Come funziona la Sottolineatura Ritardata con Codifica a Colori?",
+      "back": "Si legge l'intero paragrafo senza evidenziare; solo dopo aver compreso il concetto si sottolineano poche parole vitali usando al massimo 3 colori con significato fisso (es. Giallo concetti chiave, Verde nomi/date, Azzurro definizioni).",
+      "keyHint": "Prima comprendi il paragrafo, poi codifica con max 3 colori."
+    },
+    {
+      "cardId": "fc-m2-07",
+      "moduleId": 2,
+      "sectionId": "cap-2-3",
+      "topic": "Teoria del Carico Cognitivo",
+      "front": "Quali sono i tre tipi di carico cognitivo identificati da John Sweller (1988) nella memoria di lavoro?",
+      "back": "1) Carico Intrinseco (difficoltà naturale della materia, gestibile tramite chunking), 2) Carico Estraneo (distrazioni, notifiche, disordine, da azzerare), 3) Carico Pertinente (schemi, rielaborazione e collegamenti, da massimizzare).",
+      "keyHint": "La scrivania mentale ha spazio limitato."
+    },
+    {
+      "cardId": "fc-m2-08",
+      "moduleId": 2,
+      "sectionId": "cap-2-3",
+      "topic": "Proteggere il Carico Pertinente",
+      "front": "Quali tre strategie operative proteggono il Carico Pertinente secondo le indicazioni metodologiche COT?",
+      "back": "1) Frammentazione (chunking in micro-argomenti), 2) Focus Esclusivo (un solo compito complesso alla volta senza notifiche), 3) Doppio Canale (integrare testo e schemi grafici in parallelo).",
+      "keyHint": "Frammentazione, Focus Esclusivo, Doppio Canale."
+    },
+    {
+      "cardId": "fc-m2-09",
+      "moduleId": 2,
+      "sectionId": "cap-2-4",
+      "topic": "Appunti Efficaci",
+      "front": "Quali sono le quattro prerogative essenziali di un buon sistema di appunti?",
+      "back": "Gli appunti devono risultare Chiari, Ordinati, Leggibili ed Esaustivi. Il loro scopo non è trascrivere meccanicamente ogni parola del docente, ma avviare la rielaborazione già durante la lezione.",
+      "keyHint": "Chiari, Ordinati, Leggibili, Esaustivi."
+    },
+    {
+      "cardId": "fc-m2-10",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-1",
+      "topic": "Metodo Cornell",
+      "front": "Come è strutturato un foglio secondo il Metodo Cornell e come si usa per il ripasso attivo?",
+      "back": "È diviso in 3 zone: Colonna Destra (Note schematiche durante lezione/lettura), Colonna Sinistra (Parole chiave e domande aggiunte dopo) e Fascia Inferiore (Riassunto in 2-3 righe). Per ripassare si copre la destra e ci si interroga con gli indizi a sinistra.",
+      "keyHint": "Destra = Note, Sinistra = Indizi/Domande, Basso = Sintesi."
+    },
+    {
+      "cardId": "fc-m2-11",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "topic": "Teoria della Doppia Codifica",
+      "front": "Cosa dimostra la Teoria della Doppia Codifica di Allan Paivio e con quali supporti pratici si applica?",
+      "back": "Elaborare informazioni combinando Canale Verbale (parole, definizioni) e Canale Visivo (immagini, schemi) crea due tracce di recupero in memoria. Si applica con schizzi marginali, diagrammi di flusso, linee del tempo, tabelle comparative e codice colore.",
+      "keyHint": "Due vie di recupero in memoria: verbale + visiva."
+    },
+    {
+      "cardId": "fc-m2-12",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "topic": "Mappe Mentali vs Concettuali",
+      "front": "Qual è la differenza fondamentale tra Mappa Mentale e Mappa Concettuale per struttura, regola chiave e momento d'uso?",
+      "back": "La Mappa Mentale ha struttura radiale attorno a un centro con UNA sola parola chiave in stampatello per ramo, colori e icone per brainstorming e prima comprensione; la Mappa Concettuale ha struttura logico-gerarchica dall'alto con nodi brevi e parole-legame esplicite ('determina', 'dipende da') per organizzare e spiegare teorie all'esame.",
+      "keyHint": "Radiale con 1 parola chiave/ramo vs Gerarchica con nodi e parole-legame."
+    },
+    {
+      "cardId": "fc-m2-13",
+      "moduleId": 2,
+      "sectionId": "cap-2-4-2",
+      "topic": "Esempi Pratici ed Errori nelle Mappe",
+      "front": "Come si applicano in pratica Mappa Mentale e Mappa Concettuale sullo stesso argomento (es. Il Contratto) e quali errori vanno evitati?",
+      "back": "Nella Mappa Mentale parti dal centro CONTRATTO con 4 rami colorati (REQUISITI, EFFETTI, PATOLOGIE, TIPI) e singole parole; nella Mappa Concettuale costruisci proposizioni leggibili come '[Assenza di requisito] —(determina)→ [Nullità]'. Errori da evitare: scrivere interi paragrafi nei nodi, lasciare frecce senza parole-legame o copiare l'indice a libro aperto.",
+      "keyHint": "Niente frasi lunghe né frecce mute: ogni percorso concettuale deve suonare come una frase compiuta."
+    },
+    {
+      "cardId": "fc-m3-01",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "topic": "Curva dell'Oblio",
+      "front": "Cosa scoprì Hermann Ebbinghaus (1885) studiando la memorizzazione di sillabe senza senso?",
+      "back": "La Curva dell'Oblio: senza ripassi la perdita di memoria è rapidissima nelle prime ore (fino al 50-80% entro 24 ore), poi rallenta. Interferenza, mancanza di interesse e difficoltà del materiale accelerano la dimenticanza.",
+      "keyHint": "50-80% perso entro 24 ore senza richiami attivi."
+    },
+    {
+      "cardId": "fc-m3-02",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "topic": "Spaced Repetition",
+      "front": "Cos'è la Spaced Repetition (Ripetizione Dilazionata) e quale progressione di ripasso propone la guida?",
+      "back": "Distribuire i ripassi nel tempo a intervalli crescenti, richiamando il concetto proprio quando sta per svanire per appiattire la curva dell'oblio. Progressione tipica: entro 24 ore, dopo 3-4 giorni, dopo 7-10 giorni, dopo 3-4 settimane.",
+      "keyHint": "24h → 3-4 gg → 7-10 gg → 3-4 settimane."
+    },
+    {
+      "cardId": "fc-m3-03",
+      "moduleId": 3,
+      "sectionId": "cap-3-1",
+      "topic": "Flashcard e Software SRS",
+      "front": "Quali sono le buone pratiche per creare e rivedere flashcard con un software di Spaced Repetition (SRS)?",
+      "back": "Creare coppie domanda/risposta concise e varie, organizzate in mazzi per singolo modulo; durante la revisione richiamare sempre la risposta prima di girare la carta e valutare onestamente la difficoltà affinché l'algoritmo calcoli l'intervallo.",
+      "keyHint": "Concisione, mazzi per modulo, richiamo prima della verifica."
+    },
+    {
+      "cardId": "fc-m3-04",
+      "moduleId": 3,
+      "sectionId": "cap-3-2",
+      "topic": "Big Picture",
+      "front": "Che cos'è la 'Big Picture' e perché funge da antidoto all'ansia e alla frammentazione?",
+      "back": "È una mappa concettuale su larga scala che sintetizza l'intero programma del corso dal generale al particolare. Trasforma nozioni slegate in una rete logica coerente, riduce l'ansia e permette di navigare con sicurezza all'esame.",
+      "keyHint": "Dal generale al particolare sull'intero programma."
+    },
+    {
+      "cardId": "fc-m3-05",
+      "moduleId": 3,
+      "sectionId": "cap-3-2",
+      "topic": "Costruire la Big Picture",
+      "front": "Quali sono i 6 passi strutturati per costruire la Big Picture di un esame?",
+      "back": "1) Raccogli l'archivio iniziale (usando il syllabus come 'stele di Rosetta'); 2) Individua i 3-7 macro-argomenti portanti; 3) Disegna la struttura centrale su foglio grande o lavagna digitale; 4) Aggiungi micro-dettagli; 5) Traccia connessioni trasversali spiegando il legame; 6) Semplifica con parole chiave, icone e colori.",
+      "keyHint": "Syllabus → Colonne portanti → Connessioni trasversali."
+    },
+    {
+      "cardId": "fc-m3-06",
+      "moduleId": 3,
+      "sectionId": "cap-3-3",
+      "topic": "Simulazione d'Esame (Scritta e Orale)",
+      "front": "Come si imposta una simulazione d'esame davvero efficace sia per una prova scritta sia per una prova orale?",
+      "back": "Condizioni realistiche (tempo reale, silenzio, zero libri/appunti, domande su tutto il programma). Per lo scritto: completi l'elaborato con timer senza sbirciare. Per l'orale: estrai 2-3 domande casuali più un collegamento imprevisto e rispondi AD ALTA VOCE in 3-5 minuti (mai 'a mente'), registrandoti o confrontandoti con un compagno.",
+      "keyHint": "Niente sbirciate nello scritto; ad alta voce con timer e imprevisti nell'orale."
+    },
+    {
+      "cardId": "fc-m3-07",
+      "moduleId": 3,
+      "sectionId": "cap-3-3",
+      "topic": "Analisi dell'Errore (Scritto e Orale)",
+      "front": "Quali sono le 4 categorie dell'Analisi dell'Errore e come si manifestano tra scritto e orale?",
+      "back": "1) Conoscenza (risposta errata/vuota o spiegazione vaga → ristudia attivamente e applica Feynman); 2) Richiamo/lapsus (dimenticanza temporanea o 'sulla punta della lingua' sotto pressione → più Active Recall SRS e simulazioni cronometrate); 3) Applicazione (errore su esercizio o caso 'cosa cambia se...' → più casi pratici); 4) Distrazione/Ascolto (consegna letta male o risposta fuori tema → pausa di verifica prima di scrivere o parlare).",
+      "keyHint": "Conoscenza, Richiamo, Applicazione, Distrazione/Ascolto."
+    },
+    {
+      "cardId": "fc-m3-08",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "topic": "Gestione dell'Ansia (Scritto e Orale)",
+      "front": "Come si adattano Box Breathing (4-4-4-4) e Grounding Fisico a un esame scritto rispetto a un esame orale?",
+      "back": "Il Box Breathing (4s in, 4s hold, 4s out, 4s vuoto per 1-2 min) si pratica al banco prima dello scritto o in corridoio prima dell'orale (con un espiro lento tra una domanda e l'altra). Il Grounding usa piedi a terra e penna tra le dita allo scritto; all'orale si concentra su postura stabile sulla sedia, piedi piantati, mani composte, spalle basse e sguardo calmo.",
+      "keyHint": "Respiro 4-4-4-4 prima della prova + ancoraggio posturale e visivo in seduta."
+    },
+    {
+      "cardId": "fc-m3-09",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "topic": "Ristrutturazione Cognitiva",
+      "front": "Come si applica la Ristrutturazione Cognitiva all'ansia sia prima di uno scritto sia davanti a un'interruzione all'orale?",
+      "back": "Sostituendo i pensieri catastrofici ('Se sbaglio è finita', 'Se il prof mi interrompe sto andando male') con pensieri realistici e funzionali ('Il voto non dipende da una sola domanda; un'interruzione serve spesso a spostarsi sul punto successivo; 3 secondi di silenzio mostrano riflessione').",
+      "keyHint": "Interpretazione realistica dell'errore e dell'interruzione del docente."
+    },
+    {
+      "cardId": "fc-m3-10",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "topic": "Strategia in Aula (Triage & Micro-Regia)",
+      "front": "Qual è la strategia nei primi minuti allo scritto (Triage) rispetto ai primi secondi all'orale (Micro-Regia)?",
+      "back": "Allo scritto fai Triage: leggi tutto, classifica per difficoltà/punti, parti da una risposta sicura e salta momentaneamente i quesiti fermi per attivare l'effetto Priming. All'orale fai Micro-Regia: concediti 3-5 secondi di silenzio prima di parlare per ordinare Punto-Evidenza-Connessione (P-E-C) dentro la tua Big Picture invece di partire a raffica.",
+      "keyHint": "Scritto: Triage + ordine strategico; Orale: 3-5s di pausa per impostare P-E-C."
+    },
+    {
+      "cardId": "fc-m3-11",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "topic": "Risposta Nozionistica vs Efficace",
+      "front": "Cosa distingue una risposta nozionistica da una risposta efficace in sede scritta e orale?",
+      "back": "La risposta nozionistica elenca fatti isolati ('lista della spesa') o, all'orale, parte dal primo dettaglio ricordato a memoria sperando di centrare la domanda; la risposta efficace dichiara subito la tesi logica, la sostiene con prove mirate e collega l'argomento alla Big Picture.",
+      "keyHint": "Dimostrare comprensione e visione d'insieme, non accumulo mnemonico."
+    },
+    {
+      "cardId": "fc-m3-12",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "topic": "Metodo P-E-C (Scritto e Orale)",
+      "front": "Come funziona il Metodo P-E-C per rispondere con chiarezza sia su carta sia a voce davanti al docente?",
+      "back": "P = Punto (tesi diretta nella prima frase scritta o 'titolo parlato' immediato all'orale); E = Evidenza (2-3 prove, date, norme o esempi precisi); C = Connessione (collegamento trasversale o critico con altre parti del programma, che all'orale orienta spesso la domanda successiva verso ciò che padroneggi).",
+      "keyHint": "Punto (tesi subito) → Evidenza (prove mirate) → Connessione (Big Picture)."
+    },
+    {
+      "cardId": "fc-m3-13",
+      "moduleId": 3,
+      "sectionId": "cap-3-4",
+      "topic": "Gestire un Vuoto all'Esame Orale",
+      "front": "Come conviene reagire se durante un esame orale hai un vuoto improvviso su un dettaglio?",
+      "back": "Evita sia il mutismo da panico sia l'improvvisazione di risposte inventate: fai un respiro lento mantenendo il Grounding, dichiara la cornice generale della Big Picture ('Questo istituto rientra nell'ambito di...') o chiedi una breve precisazione sulla domanda; spesso nominare il nodo contiguo riattiva l'effetto Priming.",
+      "keyHint": "Calma + cornice Big Picture / richiesta di chiarimento per attivare il Priming."
+    },
+    {
+      "cardId": "fc-m4-01",
+      "moduleId": 4,
+      "sectionId": "cap-4-1",
+      "topic": "Triangolo Performance Cognitiva",
+      "front": "Quali sono i tre vertici del Triangolo della Performance Cognitiva e perché ignorarne uno danneggia lo studio?",
+      "back": "Sonno, Alimentazione e Movimento. Ogni processo cognitivo è radicato nella biologia: dormire poco, nutrirsi con zuccheri semplici o restare immobili compromette consolidamento mnestico, energia cerebrale e concentrazione.",
+      "keyHint": "Sonno, Alimentazione, Movimento."
+    },
+    {
+      "cardId": "fc-m4-02",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-1",
+      "topic": "Sonno e Memoria",
+      "front": "Quali due funzioni essenziali svolge il sonno profondo (7-9 ore) per chi studia?",
+      "back": "1) Consolida e riorganizza i ricordi trasferendoli dall'ippocampo alla neocorteccia (saltare una notte può ridurre il consolidamento fino al 40%); 2) Attiva il sistema glinfatico che ripulisce le tossine metaboliche accumulate nella veglia.",
+      "keyHint": "Ippocampo → Neocorteccia + pulizia glinfatica."
+    },
+    {
+      "cardId": "fc-m4-03",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-2",
+      "topic": "Alimentazione e Cervello",
+      "front": "Quanta energia consuma il cervello e quali scelte alimentari evitano la 'nebbia mentale'?",
+      "back": "Pur pesando circa il 2% del corpo, il cervello consuma ~20% delle calorie totali. Evitare zuccheri semplici e crolli glicemici privilegiando carboidrati complessi, grassi Omega-3, antiossidanti e idratazione costante.",
+      "keyHint": "2% peso → 20% calorie; energia stabile + acqua."
+    },
+    {
+      "cardId": "fc-m4-04",
+      "moduleId": 4,
+      "sectionId": "cap-4-1-3",
+      "topic": "Movimento e BDNF",
+      "front": "In che modo l'attività fisica regolare agisce come 'fertilizzante per i neuroni'?",
+      "back": "Anche una camminata di 20 minuti aumenta l'afflusso di sangue cerebrale; a lungo termine l'esercizio aerobico (30-45 min, 3-5 volte/sett.) stimola il rilascio di BDNF, proteina che sostiene i neuroni e la neurogenesi nell'ippocampo.",
+      "keyHint": "Flusso cerebrale + proteina BDNF."
+    },
+    {
+      "cardId": "fc-m4-05",
+      "moduleId": 4,
+      "sectionId": "cap-4-2",
+      "topic": "Mindfulness per lo Studio",
+      "front": "In cosa consiste il 'Ciclo della Consapevolezza' nella pratica della Mindfulness per la concentrazione?",
+      "back": "Non serve 'svuotare la mente': mentre osservi il respiro, la mente inevitabilmente vaga; accorgertene senza giudizio e riportare con gentilezza l'attenzione al respiro equivale a una ripetizione in palestra per rafforzare la corteccia prefrontale.",
+      "keyHint": "Vagare → Accorgersi senza giudizio → Ritornare al respiro."
+    },
+    {
+      "cardId": "fc-m4-06",
+      "moduleId": 4,
+      "sectionId": "cap-4-2",
+      "topic": "Rituale Deep Work",
+      "front": "Quali sono i tre pilastri pratici del rituale per attivare il Deep Work (Lavoro Profondo)?",
+      "back": "1) Spazio fisico essenziale (scrivania sgombra + cono di luce sul libro); 2) Barriere digitali (telefono invisibile in aereo in un'altra stanza, PC senza schede o notifiche); 3) Rituale di innesco (ancora sensoriale fissa, micro-obiettivo su post-it, 3 respiri + timer).",
+      "keyHint": "Spazio essenziale, barriere digitali, interruttore mentale."
+    },
+    {
+      "cardId": "fc-m4-07",
+      "moduleId": 4,
+      "sectionId": "cap-4-3",
+      "topic": "Dashboard Integrata",
+      "front": "Perché è utile costruire una Dashboard unica di studio (analogica o digitale) e cosa deve contenere?",
+      "back": "Centralizzare tutto riduce il carico cognitivo estraneo sprecato a cercare materiali sparsi. Deve includere Pianificazione/Tracciamento (calendario, diario settimanale) e un Hub per ogni materia (syllabus, appunti Cornell, mappe Big Picture).",
+      "keyHint": "Un solo quartier generale per azzerare il carico estraneo."
+    },
+    {
+      "cardId": "fc-m4-08",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-2",
+      "topic": "5 Categorie Digitali No-Brand",
+      "front": "Quali sono le 5 categorie funzionali di strumenti digitali che possono potenziare il metodo di studio?",
+      "back": "1) AI Tutor & Research (comprensione e ricerca), 2) Organizzazione Intelligente (dashboard e quaderni digitali), 3) Gestione Tempo & Energia (task S.M.A.R.T. e timer focus), 4) Memorizzazione Scientifica (software SRS), 5) Visualizzazione & Mappe (mind-mapping, whiteboard, grafica).",
+      "keyHint": "Tutor IA, Organizzazione, Tempo/Energia, SRS, Mappe."
+    },
+    {
+      "cardId": "fc-m4-09",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-3",
+      "topic": "Grounding Documentale IA",
+      "front": "Qual è il vantaggio principale dei sistemi di chat documentale ancorati alle fonti (grounding) rispetto a un chatbot generico?",
+      "back": "L'IA risponde basandosi esclusivamente sui documenti caricati dallo studente (PDF, dispense, appunti) e fornisce citazioni dirette al passaggio esatto della fonte, riducendo drasticamente il rischio di allucinazioni.",
+      "keyHint": "Risposte ancorate ai tuoi materiali con citazioni verificabili."
+    },
+    {
+      "cardId": "fc-m4-10",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4",
+      "topic": "Rischi dell'IA",
+      "front": "Quali sono i tre grandi rischi nell'uso improprio dell'Intelligenza Artificiale all'università?",
+      "back": "1) Compromissione dell'integrità accademica (plagio e perdita di apprendimento da scrittura); 2) AI Hallucinations (fatti o fonti inventate fino al 69% prive di DOI verificabile); 3) Over-reliance e atrofia cognitiva (perdita di pensiero critico e autonomia).",
+      "keyHint": "Plagio, Hallucinations, Over-reliance."
+    },
+    {
+      "cardId": "fc-m4-11",
+      "moduleId": 4,
+      "sectionId": "cap-4-4-4",
+      "topic": "Framework Etico IA",
+      "front": "Quali tre domande compongono il Framework per l'Uso Responsabile dell'IA e quali strategie prevengono errori?",
+      "back": "Domande: Intenzione (mi aiuta a pensare o evita lo sforzo?), Verifica (come controllo in modo indipendente?), Originalità (sto rielaborando personalmente?). Prevenzione: sessioni AI-free, cross-referencing su fonti accademiche, peer review e controllo temporale.",
+      "keyHint": "Intenzione, Verifica, Originalità + sessioni AI-free."
+    },
+    {
+      "cardId": "fc-m4-12",
+      "moduleId": 4,
+      "sectionId": "cap-4-5",
+      "topic": "Workflow e Time Blocking",
+      "front": "Cos'è il Time Blocking e perché conviene adottare il proprio ecosistema in modo graduale (8 settimane)?",
+      "back": "Il Time Blocking assegna compiti specifici a blocchi orari definiti (includendo studio, pause attive, movimento, riposo e vita sociale). Introdurre gli strumenti gradualmente (2 settimane per fase) evita il sovraccarico cognitivo iniziale.",
+      "keyHint": "Blocchi orari sostenibili + implementazione graduale."
+    }
+  ]
+}

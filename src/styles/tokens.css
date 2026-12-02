@@ -1,0 +1,274 @@
+/* ==========================================================================
+   COT UniPa – Guida al Metodo di Studio
+   Design Tokens, Tipografia Locale Montserrat, Temi (Light / Dark) e DSA
+   ========================================================================== */
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-LightItalic.ttf") format("truetype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-SemiBoldItalic.ttf") format("truetype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url("../../assets/fonts/Montserrat-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* Palette istituzionale COT UniPa */
+  --cot-navy: #1e4e79;
+  --cot-navy-strong: #153959;
+  --cot-navy-soft: #ebf3fa;
+  --cot-slate: #4a7096;
+  --cot-slate-soft: #f0f5fa;
+  --cot-indigo: #27357e;
+  --cot-ice: #dceef8;
+  --cot-ice-alt: #eef6fc;
+
+  /* Superfici e testo (Light Mode) */
+  --surface-page: #f4f7fa;
+  --surface-card: #ffffff;
+  --surface-subtle: #edf2f7;
+  --surface-callout-reflection: #eff6fc;
+  --surface-callout-example: #f3f9ef;
+  --surface-callout-tip: #fef8eb;
+
+  --text-primary: #1e293b;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-brand: #ffffff;
+
+  --border-subtle: #d8e2ec;
+  --border-strong: #b4c6d8;
+
+  /* Accenti discreti per le 4 Fasi */
+  --phase-1: #3699e7;
+  --phase-1-bg: #e8f4fd;
+  --phase-1-ink: #0f4d82;
+
+  --phase-2: #7cb342;
+  --phase-2-bg: #eff7e6;
+  --phase-2-ink: #2c5b0e;
+
+  --phase-3: #f39c12;
+  --phase-3-bg: #fef4e2;
+  --phase-3-ink: #7d4700;
+
+  --phase-4: #e04f6e;
+  --phase-4-bg: #fdebf0;
+  --phase-4-ink: #8a1632;
+
+  /* Stati feedback */
+  --status-success: #15803d;
+  --status-success-bg: #dcfce7;
+  --status-warning: #b45309;
+  --status-warning-bg: #fef3c7;
+  --status-danger: #b91c1c;
+  --status-danger-bg: #fee2e2;
+
+  /* Tipografia e ritmo */
+  --font-sans: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-size-base: 16px;
+  --line-height-base: 1.65;
+  --letter-spacing-base: 0;
+  --word-spacing-base: normal;
+  --measure-reading: 72ch;
+
+  /* Geometria e ombre */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-md: 0 6px 20px rgba(30, 78, 121, 0.08);
+  --shadow-lg: 0 16px 36px rgba(15, 23, 42, 0.14);
+
+  /* Focus accessibile */
+  --focus-ring: 3px solid #2563eb;
+  --header-height: 68px;
+  --sidebar-width: 296px;
+
+  /* Variabili SVG diagrammi */
+  --svg-bg: #ffffff;
+  --svg-panel: #f4f8fc;
+  --svg-ink: #1e293b;
+  --svg-muted: #52637a;
+  --svg-grid: #d4e1ee;
+  --svg-pill-navy: #1e4e79;
+  --svg-pill-green: #2f6815;
+  --svg-pill-amber: #9a4c00;
+  --svg-pill-coral: #b0183d;
+}
+
+/* Scala carattere persistente */
+html[data-font-size="normal"] {
+  --font-size-base: 16px;
+}
+
+html[data-font-size="large"] {
+  --font-size-base: 18px;
+}
+
+html[data-font-size="xlarge"] {
+  --font-size-base: 20.5px;
+}
+
+/* Tema Scuro / Riposo Visivo ad alto contrasto */
+html[data-theme="dark"] {
+  --cot-navy: #6db3f2;
+  --cot-navy-strong: #93c8f8;
+  --cot-navy-soft: #1a2d42;
+  --cot-slate: #7ca7cf;
+  --cot-slate-soft: #1c293a;
+  --cot-indigo: #a5b4fc;
+  --cot-ice: #1b314b;
+  --cot-ice-alt: #16263a;
+
+  --surface-page: #0b1220;
+  --surface-card: #131e31;
+  --surface-subtle: #1a273e;
+  --surface-callout-reflection: #17283e;
+  --surface-callout-example: #162b22;
+  --surface-callout-tip: #2b2314;
+
+  --text-primary: #f1f5f9;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-on-brand: #0b1220;
+
+  --border-subtle: #283852;
+  --border-strong: #3b5275;
+
+  --phase-1: #60b4f7;
+  --phase-1-bg: #152b44;
+  --phase-1-ink: #9ed4ff;
+
+  --phase-2: #9ccc65;
+  --phase-2-bg: #1a2e18;
+  --phase-2-ink: #c5e898;
+
+  --phase-3: #fbbf24;
+  --phase-3-bg: #2f230d;
+  --phase-3-ink: #fde68a;
+
+  --phase-4: #fb7185;
+  --phase-4-bg: #351622;
+  --phase-4-ink: #fecdd3;
+
+  --status-success: #4ade80;
+  --status-success-bg: #122d1f;
+  --status-warning: #fbbf24;
+  --status-warning-bg: #2f240e;
+  --status-danger: #f87171;
+  --status-danger-bg: #34171a;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.42);
+  --shadow-lg: 0 18px 40px rgba(0, 0, 0, 0.58);
+  --focus-ring: 3px solid #93c5fd;
+
+  --svg-bg: #131e31;
+  --svg-panel: #1a273e;
+  --svg-ink: #f1f5f9;
+  --svg-muted: #cbd5e1;
+  --svg-grid: #2e415e;
+  --svg-pill-navy: #1c4a75;
+  --svg-pill-green: #295e14;
+  --svg-pill-amber: #8a4300;
+  --svg-pill-coral: #a31538;
+}
+
+/* Modalità Alta Leggibilità / DSA */
+html[data-dsa="true"] {
+  --line-height-base: 1.85;
+  --letter-spacing-base: 0.04em;
+  --word-spacing-base: 0.14em;
+  --measure-reading: 65ch;
+}
+
+html[data-dsa="true"][data-theme="light"],
+html[data-dsa="true"]:not([data-theme="dark"]) {
+  --surface-page: #faf8f2;
+  --surface-card: #fffdf8;
+  --surface-subtle: #f2efe4;
+}
+
+html[data-dsa="true"] * {
+  text-align: left !important;
+  transition: none !important;
+  animation: none !important;
+}
+
+html[data-dsa="true"] .btn-center {
+  text-align: center !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
