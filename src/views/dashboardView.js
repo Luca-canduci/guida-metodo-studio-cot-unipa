@@ -323,6 +323,7 @@ export function renderDashboardView(data, state) {
               Ripristina da file
             </label>
             <input id="dash-import-file" type="file" accept="application/json,.json" class="sr-only" />
+            <button type="button" id="dash-install-app" class="btn btn-secondary btn-sm">Installa su PC / Mobile</button>
             <button type="button" id="dash-open-a11y" class="btn btn-secondary btn-sm">Aspetto e leggibilità</button>
           </div>
         </div>
@@ -376,6 +377,10 @@ export function bindDashboardInteractions({ container, storage, onRerender }) {
     } finally {
       fileInput.value = "";
     }
+  });
+
+  container.querySelector("#dash-install-app")?.addEventListener("click", () => {
+    document.querySelector("#install-app-btn")?.click();
   });
 
   container.querySelector("#dash-open-a11y")?.addEventListener("click", () => {

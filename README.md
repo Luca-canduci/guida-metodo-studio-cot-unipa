@@ -25,7 +25,8 @@ Portale di studio interattivo e Web App operativa per gli studenti universitari,
    - **Obiettivi ed Eisenhower:** Builder **S.M.A.R.T.** e Matrice di Eisenhower.
    - **Planner, Mindset e Mazzi:** **Planner Settimanale** a 7 giorni con livelli di energia da `1` a `5`, Riformulatore *Growth Mindset* e mazzi flashcard personali.
 
-4. **Privacy e Accessibilità**
+4. **Installabile (PWA), Privacy e Accessibilità**
+   - Installabile come **Web App (PWA)** sia su **PC desktop** che su **smartphone e tablet** (Android, iPhone e iPad) tramite l'apposito pulsante **"Installa App"**, con supporto per la consultazione **offline**.
    - Nessuna registrazione e nessun tracciamento esterno: tutti i progressi restano salvati esclusivamente sul dispositivo dello studente tramite `localStorage`.
    - Controllo dimensione testo, **Modalità Alta Leggibilità / DSA**, **Tema Scuro** e fogli dedicati per stampa **A4**.
 

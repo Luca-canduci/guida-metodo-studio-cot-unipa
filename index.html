@@ -5,6 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Guida al Metodo di Studio – COT Università degli Studi di Palermo</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231E4E79'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='800' fill='%23ffffff'%3ECOT%3C/text%3E%3C/svg%3E" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <meta name="theme-color" content="#1e4e79" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Metodo COT" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/img/apple-touch-icon.png" />
   <meta name="description" content="Guida interattiva al metodo di studio e strumenti operativi del Centro Orientamento e Tutorato (COT) – Università degli Studi di Palermo." />
   <link rel="stylesheet" href="./src/styles/tokens.css?v=4" />
   <link rel="stylesheet" href="./src/styles/layout.css?v=4" />
@@ -34,6 +41,9 @@
       </nav>
 
       <div class="header-actions">
+        <button type="button" id="install-app-btn" class="icon-btn icon-btn-install" aria-label="Installa l'applicazione su PC o smartphone">
+          <span aria-hidden="true">↓</span> Installa App
+        </button>
         <button type="button" id="open-search-btn" class="icon-btn" aria-label="Apri ricerca rapida nella guida">
           <span aria-hidden="true">⌕</span> Cerca <span class="kbd-hint">Ctrl+K</span>
         </button>
@@ -93,6 +103,7 @@
         </span>
       </div>
       <div class="footer-links">
+        <button type="button" id="footer-install-btn" class="footer-action-link">Installa l'App</button>
         <a href="#/guida/risorse">Sportello &amp; Contatti COT</a>
         <a href="#/guida/glossario">Glossario</a>
         <a href="https://www.unipa.it/strutture/orientamento/metodologia-e-tutorato/" target="_blank" rel="noopener noreferrer">Portale UniPa</a>
@@ -109,6 +120,60 @@
         <button type="button" id="close-search-btn" class="btn btn-secondary btn-sm">Chiudi</button>
       </div>
       <div id="global-search-results" class="search-results"></div>
+    </div>
+  </div>
+
+  <!-- Modal Installazione App (PC & Mobile) -->
+  <div id="install-modal-backdrop" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="install-modal-title">
+    <div class="search-modal install-modal">
+      <div class="search-modal-head" style="justify-content:space-between;">
+        <div>
+          <h2 id="install-modal-title" style="margin:0; font-size:1.1rem; color:var(--cot-navy);">Installa l'App su PC o Smartphone</h2>
+          <p class="muted" style="margin:2px 0 0; font-size:0.82rem;">Apri la Guida al Metodo di Studio con un clic dalla schermata Home o dal desktop, anche offline.</p>
+        </div>
+        <button type="button" id="close-install-btn" class="btn btn-secondary btn-sm">Chiudi</button>
+      </div>
+      <div class="install-modal-body">
+        <div id="install-direct-box" class="callout-box callout-tip" hidden style="margin-top:0;">
+          <div style="display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap;">
+            <strong>Installazione rapida disponibile su questo browser!</strong>
+            <button type="button" id="confirm-native-install-btn" class="btn btn-primary btn-sm">Installa ora</button>
+          </div>
+        </div>
+
+        <div class="install-steps-grid">
+          <article class="tough-group-card" data-platform-card="desktop">
+            <h3 style="margin:0 0 6px; font-size:0.98rem;">Su Computer (Windows, macOS, Linux)</h3>
+            <ol style="margin:0; padding-left:18px; font-size:0.86rem; display:grid; gap:4px;">
+              <li>Apri la guida con un browser compatibile con le app web (icona di installazione nella barra degli indirizzi in alto a destra).</li>
+              <li>In alternativa, apri il menu del browser (⋮ o ⋯) → <strong>Salva e condividi / App → Installa pagina come app</strong>.</li>
+              <li>Conferma su <strong>Installa</strong>: verrà creata un'icona dedicata sul desktop o nel menu Start.</li>
+            </ol>
+          </article>
+
+          <article class="tough-group-card" data-platform-card="android">
+            <h3 style="margin:0 0 6px; font-size:0.98rem;">Su Smartphone o Tablet Android</h3>
+            <ol style="margin:0; padding-left:18px; font-size:0.86rem; display:grid; gap:4px;">
+              <li>Tocca il menu del browser (<strong>⋮</strong> in alto a destra).</li>
+              <li>Seleziona <strong>Installa app</strong> oppure <strong>Aggiungi a schermata Home</strong>.</li>
+              <li>Conferma per trovare l'icona blu <strong>COT UniPa</strong> tra le tue app.</li>
+            </ol>
+          </article>
+
+          <article class="tough-group-card" data-platform-card="ios">
+            <h3 style="margin:0 0 6px; font-size:0.98rem;">Su iPhone e iPad</h3>
+            <ol style="margin:0; padding-left:18px; font-size:0.86rem; display:grid; gap:4px;">
+              <li>Apri questa pagina dal browser di sistema dell'iPhone/iPad.</li>
+              <li>Tocca l'icona <strong>Condividi</strong> (il quadrato con la freccia verso l'alto nella barra in basso o in alto).</li>
+              <li>Scorri e tocca <strong>Aggiungi alla schermata Home</strong>, poi <strong>Aggiungi</strong>.</li>
+            </ol>
+          </article>
+        </div>
+
+        <p class="muted" style="margin:12px 0 0; font-size:0.82rem;">
+          Nota sulla privacy: i tuoi progressi, le flashcard, gli appunti Cornell e il Planner restano salvati in locale sul singolo dispositivo. Usa <strong>Salva progressi su file</strong> nella Dashboard per spostarli tra PC e smartphone.
+        </p>
+      </div>
     </div>
   </div>
 

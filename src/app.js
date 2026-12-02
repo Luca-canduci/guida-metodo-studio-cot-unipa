@@ -31,6 +31,100 @@ import {
 let appData = null;
 let lastPopoverTrigger = null;
 let lastSearchTrigger = null;
+let lastInstallTrigger = null;
+let deferredInstallPrompt = null;
+
+function isRunningStandalone() {
+  return (
+    window.matchMedia?.("(display-mode: standalone)")?.matches === true ||
+    window.navigator.standalone === true
+  );
+}
+
+function detectInstallPlatform() {
+  const ua = navigator.userAgent || "";
+  const isAppleTouch =
+    /iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (isAppleTouch) return "ios";
+  if (/Android/i.test(ua)) return "android";
+  return "desktop";
+}
+
+function syncInstallUiState() {
+  const standalone = isRunningStandalone();
+  const headerBtn = document.querySelector("#install-app-btn");
+  const footerBtn = document.querySelector("#footer-install-btn");
+  const directBox = document.querySelector("#install-direct-box");
+  if (headerBtn) {
+    headerBtn.hidden = standalone;
+    headerBtn.setAttribute(
+      "data-install-ready",
+      deferredInstallPrompt ? "native" : "guide"
+    );
+  }
+  if (footerBtn) footerBtn.hidden = standalone;
+  if (directBox) directBox.hidden = !deferredInstallPrompt;
+}
+
+async function triggerNativeInstallPrompt() {
+  if (!deferredInstallPrompt) return false;
+  deferredInstallPrompt.prompt();
+  try {
+    const choice = await deferredInstallPrompt.userChoice;
+    if (choice?.outcome === "accepted") {
+      deferredInstallPrompt = null;
+      syncInstallUiState();
+      return true;
+    }
+  } catch {
+    // Ignora eventuale chiusura manuale della finestra browser
+  }
+  deferredInstallPrompt = null;
+  syncInstallUiState();
+  return false;
+}
+
+function openInstallModal() {
+  const backdrop = document.querySelector("#install-modal-backdrop");
+  if (!backdrop) return;
+  lastInstallTrigger = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  const platform = detectInstallPlatform();
+  backdrop.querySelectorAll("[data-platform-card]").forEach((card) => {
+    card.classList.toggle("is-detected", card.getAttribute("data-platform-card") === platform);
+  });
+  syncInstallUiState();
+  backdrop.hidden = false;
+  backdrop.querySelector("#close-install-btn")?.focus();
+}
+
+function closeInstallModal() {
+  const backdrop = document.querySelector("#install-modal-backdrop");
+  if (!backdrop || backdrop.hidden) return;
+  backdrop.hidden = true;
+  if (lastInstallTrigger && document.contains(lastInstallTrigger)) {
+    lastInstallTrigger.focus();
+  }
+  lastInstallTrigger = null;
+}
+
+async function handleInstallAction() {
+  if (deferredInstallPrompt) {
+    const accepted = await triggerNativeInstallPrompt();
+    if (accepted) return;
+  }
+  openInstallModal();
+}
+
+function registerServiceWorker() {
+  if (!("serviceWorker" in navigator)) return;
+  if (window.location.protocol !== "https:" && window.location.protocol !== "http:") return;
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {
+      // Ignora silenziosamente se il service worker non è registrabile nell'ambiente corrente
+    });
+  });
+}
 
 function applyPreferencesToDocument(prefs) {
   const root = document.documentElement;
@@ -317,6 +411,29 @@ function setupShellListeners() {
     applyPreferencesToDocument(next);
   });
 
+  // Installazione PWA (PC e Mobile)
+  syncInstallUiState();
+  window.addEventListener("beforeinstallprompt", (e) => {
+    e.preventDefault();
+    deferredInstallPrompt = e;
+    syncInstallUiState();
+  });
+  window.addEventListener("appinstalled", () => {
+    deferredInstallPrompt = null;
+    closeInstallModal();
+    syncInstallUiState();
+  });
+  document.querySelector("#install-app-btn")?.addEventListener("click", handleInstallAction);
+  document.querySelector("#footer-install-btn")?.addEventListener("click", handleInstallAction);
+  document.querySelector("#confirm-native-install-btn")?.addEventListener("click", async () => {
+    await triggerNativeInstallPrompt();
+    closeInstallModal();
+  });
+  document.querySelector("#close-install-btn")?.addEventListener("click", closeInstallModal);
+  document.querySelector("#install-modal-backdrop")?.addEventListener("click", (e) => {
+    if (e.target.id === "install-modal-backdrop") closeInstallModal();
+  });
+
   // Ricerca istantanea
   document.querySelector("#open-search-btn")?.addEventListener("click", openSearchModal);
   document.querySelector("#close-search-btn")?.addEventListener("click", closeSearchModal);
@@ -344,6 +461,7 @@ function setupShellListeners() {
       openSearchModal();
     } else if (e.key === "Escape") {
       closeSearchModal();
+      closeInstallModal();
       closeGlossaryPopover();
     }
   });
@@ -352,6 +470,7 @@ function setupShellListeners() {
 }
 
 async function init() {
+  registerServiceWorker();
   applyPreferencesToDocument(storageAdapter.getState().preferences);
   setupShellListeners();
 

@@ -2569,3 +2569,49 @@ html[data-theme="dark"] .planner-slot-chip {
     max-height: none;
   }
 }
+
+/* Modal & Pulsante Installazione PWA */
+.icon-btn-install {
+  border-color: var(--cot-navy);
+  color: var(--cot-navy);
+  background: var(--cot-navy-soft);
+}
+
+html[data-theme="dark"] .icon-btn-install {
+  color: var(--text-primary);
+}
+
+.icon-btn-install[hidden] {
+  display: none;
+}
+
+.install-modal {
+  max-width: 720px;
+}
+
+.install-modal-body {
+  padding: 16px;
+  overflow-y: auto;
+}
+
+.install-steps-grid {
+  display: grid;
+  gap: 12px;
+}
+
+[data-platform-card].is-detected {
+  border-color: var(--cot-navy);
+  border-width: 2px;
+  background: var(--cot-navy-soft);
+}
+
+[data-platform-card].is-detected h3::after {
+  content: " · Dispositivo attuale";
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--cot-navy);
+}
+
+html[data-theme="dark"] [data-platform-card].is-detected h3::after {
+  color: var(--text-primary);
+}
