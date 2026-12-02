@@ -61,13 +61,27 @@ export function buildSandboxFixture(kind = "full") {
         lastReviewedISO: threeDaysAgo,
       };
     }
+    for (let i = 1; i <= 10; i += 1) {
+      const id = `fc-m2-${String(i).padStart(2, "0")}`;
+      srsCards[id] = {
+        status: "learning",
+        easeFactor: 2.5,
+        intervalDays: 1,
+        repetitions: 1,
+        dueDateISO: yesterday,
+        lapses: 0,
+        illusionCount: 0,
+        toughOpen: false,
+        lastReviewedISO: threeDaysAgo,
+      };
+    }
     return {
       schemaVersion: 1,
       preferences: {
         fontSize: "normal",
         highReadabilityDsa: false,
         darkMode: false,
-        sessionCardLimit: 15,
+        sessionCardLimit: 10,
       },
       onboarding: {
         completedCheckup: true,
@@ -180,7 +194,7 @@ export function mountSandboxToolbar({ storageAdapter, onReload }) {
       </div>
       <div class="sandbox-banner-actions">
         <button type="button" class="sandbox-btn" id="sb-load-demo">Carica dati demo</button>
-        <button type="button" class="sandbox-btn" id="sb-load-backlog">Simula backlog (12)</button>
+        <button type="button" class="sandbox-btn" id="sb-load-backlog">Simula backlog (22)</button>
         <button type="button" class="sandbox-btn" id="sb-reset-data">Azzera dati Sandbox</button>
         ${
           hasQueryToggle
