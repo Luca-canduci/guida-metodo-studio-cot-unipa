@@ -2615,3 +2615,66 @@ html[data-theme="dark"] .icon-btn-install {
 html[data-theme="dark"] [data-platform-card].is-detected h3::after {
   color: var(--text-primary);
 }
+
+/* Barra Ambiente Sandbox di Prova */
+.sandbox-banner {
+  background: #fffbeb;
+  border-bottom: 2px solid #d97706;
+  color: #78350f;
+  padding: 8px 16px;
+  font-size: 0.82rem;
+}
+
+.sandbox-banner-inner {
+  max-width: 1360px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px 14px;
+}
+
+.sandbox-banner-info {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.sandbox-pill {
+  background: #b45309;
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.sandbox-banner-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sandbox-btn {
+  border: 1px solid #d97706;
+  background: #ffffff;
+  color: #78350f;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.sandbox-btn:hover {
+  background: #fef3c7;
+}
+
+.sandbox-btn-exit {
+  border-color: #991b1b;
+  color: #991b1b;
+}

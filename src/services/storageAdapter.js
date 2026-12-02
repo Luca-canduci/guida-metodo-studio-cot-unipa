@@ -1,10 +1,14 @@
 /**
- * Local-First StorageAdapter (chiave `cot_unipa_studio_v1`).
+ * Local-First StorageAdapter (chiave produzione `cot_unipa_studio_v1`,
+ * automaticamente isolata su `cot_unipa_studio_sandbox_v1` in ambiente sandbox).
  * Isola la persistenza in localStorage dietro un'interfaccia sincrona/reattiva
  * predisposta per backup/ripristino JSON e futura estensione remota opzionale.
  */
 
-export const STORAGE_KEY = "cot_unipa_studio_v1";
+import { getActiveStorageKey, PROD_STORAGE_KEY } from "../utils/sandboxMode.js?v=4";
+
+export const STORAGE_KEY = PROD_STORAGE_KEY;
+export const ACTIVE_STORAGE_KEY = getActiveStorageKey();
 export const STATE_SCHEMA_VERSION = 1;
 
 const VALID_FONT_SIZES = new Set(["normal", "large", "xlarge"]);
@@ -197,7 +201,7 @@ class StorageAdapter {
 
   loadInitialState() {
     try {
-      const rawText = window.localStorage.getItem(STORAGE_KEY);
+      const rawText = window.localStorage.getItem(ACTIVE_STORAGE_KEY);
       if (!rawText) return createDefaultState();
       return validateAndNormalizeState(JSON.parse(rawText));
     } catch {
@@ -208,7 +212,7 @@ class StorageAdapter {
   saveState(nextState) {
     this.state = nextState;
     try {
-      window.localStorage.setItem(STORAGE_KEY, JSON.stringify(nextState));
+      window.localStorage.setItem(ACTIVE_STORAGE_KEY, JSON.stringify(nextState));
       if (!this.persistRequested && navigator.storage && typeof navigator.storage.persist === "function") {
         this.persistRequested = true;
         navigator.storage.persist().catch(() => {});
@@ -217,6 +221,12 @@ class StorageAdapter {
       this.memoryFallback = nextState;
     }
     this.notify();
+  }
+
+  resetToDefault() {
+    const fresh = createDefaultState();
+    this.saveState(fresh);
+    return fresh;
   }
 
   getState() {

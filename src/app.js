@@ -6,6 +6,7 @@
 
 import { storageAdapter } from "./services/storageAdapter.js?v=4";
 import { escapeHtml, loadAppData, runGlobalSearch } from "./utils/dataService.js?v=4";
+import { isSandboxMode, mountSandboxToolbar } from "./utils/sandboxMode.js?v=4";
 import {
   bindGuideInteractions,
   renderChapterReader,
@@ -119,6 +120,13 @@ async function handleInstallAction() {
 function registerServiceWorker() {
   if (!("serviceWorker" in navigator)) return;
   if (window.location.protocol !== "https:" && window.location.protocol !== "http:") return;
+  if (isSandboxMode()) {
+    // In sandbox disattiva/rimuove eventuali worker in cache per vedere subito le modifiche
+    navigator.serviceWorker.getRegistrations().then((regs) => {
+      regs.forEach((r) => r.unregister().catch(() => null));
+    }).catch(() => null);
+    return;
+  }
   window.addEventListener("load", () => {
     navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {
       // Ignora silenziosamente se il service worker non è registrabile nell'ambiente corrente
@@ -471,6 +479,13 @@ function setupShellListeners() {
 
 async function init() {
   registerServiceWorker();
+  mountSandboxToolbar({
+    storageAdapter,
+    onReload: () => {
+      applyPreferencesToDocument(storageAdapter.getState().preferences);
+      renderCurrentRoute();
+    },
+  });
   applyPreferencesToDocument(storageAdapter.getState().preferences);
   setupShellListeners();
 

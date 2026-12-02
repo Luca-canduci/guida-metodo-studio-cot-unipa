@@ -14,6 +14,7 @@ const CORE_PRECACHE_URLS = [
   "./src/services/storageAdapter.js",
   "./src/utils/dashboardSelectors.js",
   "./src/utils/dataService.js",
+  "./src/utils/sandboxMode.js",
   "./src/utils/sm2.js",
   "./src/views/dashboardView.js",
   "./src/views/guideView.js",
